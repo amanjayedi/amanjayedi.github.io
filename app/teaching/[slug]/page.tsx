@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { courses, pods } from "@/content/teaching";
+import { courses, type Work } from "@/content/teaching";
 import { Vid } from "@/components/EntryPage";
 
 export function generateStaticParams() {
@@ -16,12 +16,20 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 const anchor = (i: number) => `work-${i + 1}`;
 
+// "Spring 2026" -> 2026.1, "Fall 2025" -> 2025.3, "2018" -> 2018
+function order(t: string) {
+  const y = Number(t.match(/\d{4}/)?.[0] ?? 0);
+  return y + (/spring/i.test(t) ? 0.1 : /summer/i.test(t) ? 0.2 : /fall/i.test(t) ? 0.3 : 0);
+}
+
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const i = courses.findIndex((c) => c.slug === slug);
   if (i < 0) notFound();
   const c = courses[i];
   const prev = courses[i - 1], next = courses[i + 1];
+  const terms = [...new Set(c.work.map((w) => w.term))].sort((a, b) => order(b) - order(a));
+  const href = (w: Work, k: number) => (w.slug ? `/teaching/${c.slug}/${w.slug}/` : `#${anchor(k)}`);
   return (
     <>
       <div className="crumb"><Link href="/teaching/">Teaching</Link> / <b>{c.title}</b></div>
@@ -41,40 +49,37 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <p>{c.prerequisites}</p>
 
           <h2>Student work</h2>
-          <table className="tbl">
-            <thead><tr><th className="n">#</th><th>Project</th><th>Students</th><th className="hide-s">Term</th></tr></thead>
-            <tbody>
-              {c.work.map((w, k) => (
-                <tr key={k}>
-                  <td className="n">{String(k + 1).padStart(2, "0")}</td>
-                  <td><a className="lnk" href={`#${anchor(k)}`}>{w.project}</a>{w.link && <> · <Link className="lnk" href={w.link.href}>{w.link.text}</Link></>}</td>
-                  <td>{w.students}</td>
-                  <td className="hide-s n">{w.term}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-
-          {c.pods && (
-            <>
-              <h2 id="pods">Sensor pods, Fall 2026</h2>
-              <p>Six student teams built working pods with the INFOTC 4980 Senior Capstone. Each pod has its enclosure files, assembly and run instructions, tools and materials, and photos of the build.</p>
-              <table className="tbl">
-                <thead><tr><th className="n">Pod</th><th>Name</th><th>Build files</th></tr></thead>
+          <p className="note">Grouped by semester. Open a project to see its figures, videos and every file the students submitted.</p>
+          {terms.map((t, ti) => (
+            <details className="term" key={t} open={ti === 0}>
+              <summary>{t}<span>{c.work.filter((w) => w.term === t).length} {c.work.filter((w) => w.term === t).length === 1 ? "project" : "projects"}</span></summary>
+              <table className="tbl work">
+                <thead><tr><th className="hide-s"></th><th>Project</th><th className="hide-s">Students</th><th className="n">Files</th></tr></thead>
                 <tbody>
-                  {pods.map((p) => (
-                    <tr key={p.pod}><td className="n">{p.pod}</td><td>{p.name || "—"}</td><td style={{ color: "var(--mute)" }}>Repository to be published</td></tr>
+                  {c.work.map((w, k) => w.term !== t ? null : (
+                    <tr key={k}>
+                      <td className="hide-s cv">{w.cover ? <Link href={href(w, k)} tabIndex={-1} aria-hidden="true"><img src={w.cover} alt="" loading="lazy" /></Link> : w.pages ? <a href={href(w, k)} tabIndex={-1} aria-hidden="true"><img src={`/img/${c.slug}/page-${w.pages[0]}.jpg`} alt="" loading="lazy" /></a> : null}</td>
+                      <td>
+                        {w.slug ? <Link className="lnk" href={href(w, k)}>{w.project}</Link> : <a className="lnk" href={href(w, k)}>{w.project}</a>}
+                        {w.link && <> · <Link className="lnk" href={w.link.href}>{w.link.text}</Link></>}
+                        <span className="who">{w.students}</span>
+                        {w.desc && <span className="desc">{w.desc}</span>}
+                        {w.award && <span className="award">{w.award}</span>}
+                      </td>
+                      <td className="hide-s">{w.students}</td>
+                      <td className="n">{w.slug ? <Link className="lnk" href={`${href(w, k)}#files`}>Files</Link> : <a className="lnk" href={href(w, k)}>Boards</a>}</td>
+                    </tr>
                   ))}
                 </tbody>
               </table>
-            </>
-          )}
+            </details>
+          ))}
 
-          {c.work.map((w, k) => (
+          {c.work.map((w, k) => w.slug || !w.pages ? null : (
             <section key={k} id={anchor(k)}>
               <h2>{String(k + 1).padStart(2, "0")} · {w.project}</h2>
               <p className="authors" style={{ margin: "0 0 6px" }}>{w.students}, {w.term}</p>
-              {w.pages.map((p) => (
+              {w.pages?.map((p) => (
                 <figure className="board" key={p}>
                   <a href={`/img/${c.slug}/page-${p}.jpg`} target="_blank" rel="noopener"><img src={`/img/${c.slug}/page-${p}.jpg`} alt={`${w.project}, ${w.students}`} loading="lazy" /></a>
                 </figure>
@@ -88,7 +93,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <h4>Terms</h4><ul><li>{c.terms}</li></ul>
           <h4>Where</h4><ul><li>{c.place}</li></ul>
           <h4>Instructors</h4><ul>{c.instructors.split(", ").map((n) => <li key={n}>{n}</li>)}</ul>
-          <h4>Student work</h4><ul>{c.work.map((w, k) => <li key={k}><a href={`#${anchor(k)}`}>{w.students.split(", ").length > 2 ? w.project.split(":")[0] : w.students}</a></li>)}</ul>
+          <h4>Student work</h4><ul>{c.work.map((w, k) => <li key={k}><a href={href(w, k)}>{w.students.split(", ").length > 2 || w.slug?.startsWith("pod-") ? w.project.split(":")[0] : w.students}</a></li>)}</ul>
         </aside>
       </div>
       <div className="rule" />

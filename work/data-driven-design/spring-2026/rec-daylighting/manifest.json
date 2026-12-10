@@ -1,0 +1,106 @@
+{
+ "files": [
+  {
+   "path": "00_Project_Cover/Rec-Center-daylighting-condition.png",
+   "kind": "image",
+   "size": 197267
+  },
+  {
+   "path": "01_Project_Overview/project_overview.docx",
+   "kind": "file",
+   "size": 15632
+  },
+  {
+   "path": "01_Project_Overview/project_overview.pdf",
+   "kind": "file",
+   "size": 87339,
+   "note": "PDF of project_overview.docx"
+  },
+  {
+   "path": "02_Scripts/Daylight_Energy_Thermal-Elly.gh",
+   "kind": "file",
+   "size": 328946
+  },
+  {
+   "path": "02_Scripts/Elly_simulation_rec.gh",
+   "kind": "file",
+   "size": 1204327
+  },
+  {
+   "path": "03_Datasets/Inputs_RecTwin.xlsx",
+   "kind": "file",
+   "size": 205850
+  },
+  {
+   "path": "03_Datasets/MizzouRec_Occupancy_24_25.xlsx",
+   "kind": "file",
+   "size": 1030138
+  },
+  {
+   "path": "03_Datasets/Outputs_RecTwin.xlsx",
+   "kind": "file",
+   "size": 976047
+  },
+  {
+   "path": "03_Datasets/building_program_schedules_final.xlsx",
+   "kind": "file",
+   "size": 880886
+  },
+  {
+   "path": "04_Figures/06B_diurnal_illum_light_occ.jpg",
+   "kind": "image",
+   "size": 129968
+  },
+  {
+   "path": "04_Figures/06D_misalignment_lit_but_empty.jpg",
+   "kind": "image",
+   "size": 103996
+  },
+  {
+   "path": "04_Figures/06F_illum_cdf_by_occupancy.jpg",
+   "kind": "image",
+   "size": 84795
+  },
+  {
+   "path": "04_Figures/06H_scenario_comparison.jpg",
+   "kind": "image",
+   "size": 129217
+  },
+  {
+   "path": "04_Figures/5-13-26.png",
+   "kind": "image",
+   "size": 25541
+  },
+  {
+   "path": "04_Figures/Mizzou-Rec-Map.jpg",
+   "kind": "image",
+   "size": 154066
+  },
+  {
+   "path": "04_Figures/Rec-Center-daylighting-condition.png",
+   "kind": "image",
+   "size": 197267
+  },
+  {
+   "path": "04_Figures/Screenshot-2026-05-12-222620.png",
+   "kind": "image",
+   "size": 194553
+  },
+  {
+   "path": "04_Figures/Visualizing-Hourly-Illuminance.png",
+   "kind": "image",
+   "size": 109754
+  },
+  {
+   "path": "05_Poster/ARCHST-4325_Research-Poster-1.jpg",
+   "kind": "image",
+   "size": 368923
+  },
+  {
+   "path": "06_Report/team04elly_219245_42782271_ARCHST_4325_FinalReport2.pdf",
+   "kind": "file",
+   "size": 993057
+  }
+ ],
+ "omitted": []
+}

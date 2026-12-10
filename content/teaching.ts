@@ -1,4 +1,25 @@
-export type Work = { project: string; students: string; term: string; pages: number[]; link?: { text: string; href: string }; videos?: { src: string; cap: string }[] };
+export type Work = {
+  project: string;
+  students: string;
+  term: string;
+  /** Portfolio page spreads, from /img/<course>/page-N.jpg */
+  pages?: number[];
+  link?: { text: string; href: string };
+  videos?: { src: string; cap: string }[];
+  /** A detail page at /teaching/<course>/<slug>/ with the project's files */
+  slug?: string;
+  /** Folder under /work holding the project's files */
+  folder?: string;
+  /** Cover image: the round thumbnail in the student work table */
+  cover?: string;
+  /** One or two sentences for the table and the detail page */
+  desc?: string;
+  award?: string;
+  /** The image to show first on the detail page, as a path inside the folder */
+  lead?: string;
+};
+
+export type Institution = "University of Missouri" | "Bangladesh University of Engineering and Technology" | "Ahsanullah University of Science and Technology";
 
 export type Course = {
   slug: string;
@@ -7,14 +28,13 @@ export type Course = {
   terms: string;
   place: string;
   instructors: string;
-  institution: "University of Missouri" | "Ahsanullah University of Science and Technology";
+  institution: Institution;
   cover: string;
   short: string;
   summary: string[];
   deliverables: string[];
   prerequisites: string;
   work: Work[];
-  pods?: boolean;
 };
 
 export const philosophy = {
@@ -36,7 +56,7 @@ export const courses: Course[] = [
     slug: "data-driven-design",
     code: "ARCHST 4325 / 7325",
     title: "Data-Driven Building Design",
-    terms: "Fall 2025",
+    terms: "Spring 2026",
     place: "University of Missouri",
     instructors: "Jayedi Aman",
     institution: "University of Missouri",
@@ -54,10 +74,45 @@ export const courses: Course[] = [
     ],
     prerequisites: "No prior coding is required. Basic 3D modeling is helpful.",
     work: [
-      { project: "Mizzouing Twin: ML-enhanced digital twin for housing affordability", students: "MD Obidul Haque", term: "Fall 2025", pages: [51] },
-      { project: "Rec HVAC Sim: occupancy-driven HVAC scheduling in recreational facilities", students: "Aubry Boulware, Abigail Hillman", term: "Fall 2025", pages: [52], link: { text: "Became RecTwin", href: "/projects/rectwin/" } },
-      { project: "Cultivation Tube: parametric workflows for bio-based materials", students: "Lancing Moore, Janelle Godwyll, Nate McCann, Neveah Neal, Bishop Lamm, Lani Redecker", term: "Fall 2025", pages: [53] },
-      { project: "Rec Daylighting: daylighting the Student Recreation Center", students: "Student team", term: "Fall 2025", pages: [54] },
+      { slug: "bio-digital-construction", folder: "data-driven-design/spring-2026/bio-digital-construction", cover: "/work/data-driven-design/spring-2026/bio-digital-construction/cover.jpg", term: "Spring 2026",
+        project: "Bio-Digital Construction: a mycelium cultivation tube and parametric design system",
+        students: "Lancing Moore, Janelle Godwyll, Nate McCann, Neveah Neal, Bishop Lamm, Lani Redecker",
+        desc: "Parametric tools for 3D-printable and castable objects made with mycelium-enhanced bioplastics, centered on a cultivation tube whose size, profile and lattice respond to the growing needs of five edible mushroom species. Structure was tested in Karamba and Octopus.",
+        award: "Research Award, Applied Design category, Show Me Research Week 2026" },
+      { slug: "three-by-three", folder: "data-driven-design/spring-2026/three-by-three", cover: "/work/data-driven-design/spring-2026/three-by-three/cover.jpg", term: "Spring 2026",
+        project: "Three by Three: thermal comfort and daylight in small homes",
+        students: "Dani Jennings, Gail Bray, Andrew Bush",
+        desc: "Tests north and south window-to-wall ratios and shading depth on three single-family homes in three climates, Minneapolis, Phoenix and Miami, to find the configurations that balance thermal comfort with spatial daylight autonomy." },
+      { slug: "rec-hvac-sim", folder: "data-driven-design/spring-2026/rec-hvac-sim", cover: "/work/data-driven-design/spring-2026/rec-hvac-sim/cover.jpg", term: "Spring 2026",
+        project: "Rec HVAC Sim: occupancy-driven HVAC in a fitness center",
+        students: "Aubry Boulware, Abigail Hillman",
+        desc: "EnergyPlus simulations of the Mizzou Student Recreation Center, driven by two years of hourly occupancy counts, compare an always-on HVAC schedule with an occupancy-driven one and check comfort against ASHRAE 55.",
+        link: { text: "Became RecTwin", href: "/projects/rectwin/" } },
+      { slug: "rec-daylighting", folder: "data-driven-design/spring-2026/rec-daylighting", cover: "/work/data-driven-design/spring-2026/rec-daylighting/cover.jpg", term: "Spring 2026",
+        project: "Daylighting optimization for a recreational facility",
+        students: "Elly Limas",
+        desc: "Compares occupancy-based, daylight-based and combined lighting controls for the Cardio Gallery, Weight Room and North Courts of MizzouRec, using hourly occupancy and simulated illuminance." },
+      { slug: "old-walls-new-light", folder: "data-driven-design/spring-2026/old-walls-new-light", cover: "/work/data-driven-design/spring-2026/old-walls-new-light/cover.jpg", term: "Spring 2026",
+        project: "Old Walls, New Light: daylighting retrofits in historic masonry buildings",
+        students: "Joshua Amelunke",
+        desc: "500 facade retrofit iterations on a 1930s masonry storefront, simulated in Ladybug Tools, show which window sizes and distributions raise spatial daylight autonomy while keeping energy use near the benchmark.",
+        award: "Research Award, Applied Design category, Show Me Research Week 2026" },
+      { slug: "energy-aware-cbm", folder: "data-driven-design/spring-2026/energy-aware-cbm", cover: "/work/data-driven-design/spring-2026/energy-aware-cbm/cover.jpg", term: "Spring 2026",
+        project: "Energy-Aware CBM: condition-based maintenance that counts energy",
+        students: "T.J. Owens",
+        desc: "200 parametric simulations of a Navy administrative building at Point Mugu, California compare Department of Defense condition-based maintenance with a strategy that adds the annual energy penalty of degraded systems, judged by savings-to-investment ratio over 50 years." },
+      { slug: "shelter-cluster", lead: "04_Figures/Poster-Report/id1_1.png", folder: "data-driven-design/spring-2026/shelter-cluster", cover: "/work/data-driven-design/spring-2026/shelter-cluster/cover.jpg", term: "Spring 2026",
+        project: "Shelter Cluster: form and performance in two informal settlements",
+        students: "Anindita Laz Banti, Jaime Rodriguez",
+        desc: "A hybrid simulation and machine learning framework tests how density, height, window size and orientation drive energy use, daylight and comfort in a Rohingya refugee camp in Bangladesh and an informal settlement in Peru. Accepted at SiGraDi 2026." },
+      { slug: "mizzouing-twin", folder: "data-driven-design/spring-2026/mizzouing-twin", cover: "/work/data-driven-design/spring-2026/mizzouing-twin/cover.jpg", term: "Spring 2026",
+        project: "Mizzouing Twin: an ML-enhanced digital twin for housing affordability",
+        students: "Md Obidul Haque",
+        desc: "A digital twin of Hawthorne Apartments near campus generates hourly EnergyPlus schedules for 10 units and trains five models to predict cooling, heating and lighting, linking wasted HVAC energy to what graduate students pay to live close to campus." },
+      { slug: "interactive-moo", folder: "data-driven-design/spring-2026/interactive-moo", cover: "/work/data-driven-design/spring-2026/interactive-moo/cover.jpg", term: "Spring 2026",
+        project: "Interactive multi-objective optimization with deep learning",
+        students: "Meftah Uddin",
+        desc: "A neural network surrogate trained on 600 EnergyPlus runs replaces simulation inside NSGA-III, so a web dashboard can return Pareto-optimal designs for energy use, peak heating and daylight in one to three minutes. Written with Sanjeev Khanna." },
     ],
   },
   {
@@ -116,8 +171,31 @@ export const courses: Course[] = [
       { project: "Informal Settlements (medal holder)", students: "Ben Hendricks, Milena Fischer", term: "Fall 2025", pages: [93], videos: [{ src: "/video/df-medal.mp4", cap: "Process video, Ben Hendricks and Milena Fischer." }] },
       { project: "Ar(More)", students: "Boris Murillo", term: "Fall 2025", pages: [94], videos: [{ src: "/video/df-armore.mp4", cap: "Process video, Boris Murillo." }] },
       { project: "Pocket Sensor Pod, cross-course collaboration", students: "Student groups with INFOTC 4980 teams", term: "Fall 2026", pages: [95, 96], link: { text: "Research project", href: "/projects/pocket-sensor-pod/" } },
+      { slug: "pod-01", lead: "photos/IMG_9659.jpg", folder: "digital-fabrication/fall-2026/pod-01", cover: "/work/digital-fabrication/fall-2026/pod-01/cover.jpg", term: "Fall 2026",
+        project: "Sensor pod 01",
+        students: "Blust, Hanenkratt",
+        desc: "A layered box enclosure printed in rainbow filament, developed from hand sketches and tapered studies in Rhino, with the build documented in photos, process videos and a final video." },
+      { slug: "pod-02", lead: "pod_pictures/Pod-Picture.png", folder: "digital-fabrication/fall-2026/pod-02", cover: "/work/digital-fabrication/fall-2026/pod-02/cover.jpg", term: "Fall 2026",
+        project: "Sensor pod 02: Eureka",
+        students: "Erik Wagner, Ellery Miller",
+        desc: "A two-part enclosure joined by a wire channel neck with a shock mount: the Raspberry Pi, battery and GPS sit in the lower pod, and the cameras and light sensor in the upper pod." },
+      { slug: "pod-03", lead: "pod_pictures/Pod-White-Background.jpg", folder: "digital-fabrication/fall-2026/pod-03", cover: "/work/digital-fabrication/fall-2026/pod-03/cover.jpg", term: "Fall 2026",
+        project: "Sensor pod 03: Barbi Haus",
+        students: "Chloe Harmon, Kaitlyn Nebe",
+        desc: "A house-shaped pod in pink print and laser-cut acrylic, with a touchscreen to start and stop capture along a walking route." },
+      { slug: "pod-04", lead: "pod_pictures/Final-Pod-2.jpg", folder: "digital-fabrication/fall-2026/pod-04", cover: "/work/digital-fabrication/fall-2026/pod-04/cover.jpg", term: "Fall 2026",
+        project: "Sensor pod 04: EWOK",
+        students: "Braxton, Ethan",
+        desc: "A stacked pod of printed discs on a central tube: sensors mount to the discs, which open on latches for access." },
+      { slug: "pod-05", lead: "pod_pictures/IMG_1174.jpg", folder: "digital-fabrication/fall-2026/pod-05", cover: "/work/digital-fabrication/fall-2026/pod-05/cover.jpg", term: "Fall 2026",
+        project: "Sensor pod 05: PIP-EN",
+        students: "Obidul Haque, Michaela Beccastro",
+        desc: "A character-like body in black and teal ABS, with the thermal camera, 360 camera and light sensor in its eyes and a front display to start data collection." },
+      { slug: "pod-06", lead: "pod_pictures/Pink-Raspberry-Camera-Enclosure.jpg", folder: "digital-fabrication/fall-2026/pod-06", cover: "/work/digital-fabrication/fall-2026/pod-06/cover.jpg", term: "Fall 2026",
+        project: "Sensor pod 06: The Asakusa Sensor Pod",
+        students: "Megan Branstetter, Ariel Jacobson",
+        desc: "A four-piece pink enclosure with openings aligned to the ports, the 360 camera and the light sensor; data is stored on the Pi's SD card." },
     ],
-    pods: true,
   },
   {
     slug: "studio-i",
@@ -199,6 +277,37 @@ export const courses: Course[] = [
     ],
   },
   {
+    slug: "environmental-simulation",
+    code: "ARCH 422",
+    title: "Environmental Simulation",
+    terms: "Spring 2021",
+    place: "Department of Architecture, Bangladesh University of Engineering and Technology, Dhaka",
+    instructors: "Md Ashikur Rahman Joarder, Gourab Kundu, Jayedi Aman",
+    institution: "Bangladesh University of Engineering and Technology",
+    cover: "/work/environmental-simulation/spring-2021/admin-building-retrofit/cover.jpg",
+    short: "Daylight, energy, ventilation and comfort simulation on one real building, from a lux meter to multi-objective optimization.",
+    summary: [
+      "Environmental Simulation is a design support course for fourth-year architecture students at BUET. Students learn to judge an indoor environment with rules of thumb and simulation tools against national and international codes, including BNBC, IESNA, ASHRAE and LEED, and to tie the results back to design decisions. I co-taught the course with Professor Md Ashikur Rahman Joarder and Gourab Kundu.",
+      "Each student works on one real building across the term. Exercises begin with measuring light in a room with a lux meter, then build a base model and a modified test case of the building. From there, students run daylight studies in ECOTECT, DAYSIM and Climate Studio, thermal and energy models for single and multiple zones, natural and hybrid ventilation, a path to net zero, and spatial thermal comfort. The term closes with iterative modeling and with single- and multi-objective optimization in Grasshopper.",
+    ],
+    deliverables: [
+      "Light measurement with a lux meter, and base and modified 3D models of a real building",
+      "Daylight simulation: ECOTECT, DAYSIM, and Climate Studio (illuminance, sDA, ASE, UDI, glare, LEED v4.1 report)",
+      "Electric lighting design and full-building daylight analysis",
+      "Energy use intensity: web-based tools, single-zone and multi-zone thermal models, natural and hybrid ventilation",
+      "Path to net zero with PV, and spatial thermal comfort",
+      "Iterative modeling with TT Toolbox, single-objective optimization with Galapagos, and multi-objective optimization with Octopus and Wallacei",
+      "A compiled report with a conclusion for each exercise",
+    ],
+    prerequisites: "Level 4, Term 1 of the B.Arch. program.",
+    work: [
+      { slug: "admin-building-retrofit", lead: "pages/page-012.jpg", folder: "environmental-simulation/spring-2021/admin-building-retrofit", cover: "/work/environmental-simulation/spring-2021/admin-building-retrofit/cover.jpg", term: "Spring 2021",
+        project: "Admin Building, Department of Architecture: a facade retrofit tested by simulation",
+        students: "Sanjana Kabir Anandi",
+        desc: "A full term of simulation on the BUET architecture admin building. A modified facade with new window-to-wall ratios and shading is tested against the existing building for daylight, glare, energy use, ventilation and comfort, ending in a path to net zero and multi-objective optimization." },
+    ],
+  },
+  {
     slug: "thesis-studio",
     code: "Thesis Architecture Studio",
     title: "Thesis Architecture Studio",
@@ -225,13 +334,4 @@ export const courses: Course[] = [
       { project: "Tamabil Landport at Sylhet", students: "Auli Hasan", term: "2018", pages: [83] },
     ],
   },
-];
-
-export const pods = [
-  { pod: "Pod 01", name: "", file: "Pod01" },
-  { pod: "Pod 02", name: "Eureka", file: "Pod02" },
-  { pod: "Pod 03", name: "BarbiHaus", file: "Pod03" },
-  { pod: "Pod 04", name: "", file: "Pod04" },
-  { pod: "Pod 05", name: "PIP-EN", file: "Pod05" },
-  { pod: "Pod 06", name: "", file: "Pod06" },
 ];

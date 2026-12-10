@@ -1,0 +1,138 @@
+{
+ "files": [
+  {
+   "path": "00_Project_Cover/EnergyAwareCBM.jpg",
+   "kind": "image",
+   "size": 110108
+  },
+  {
+   "path": "01_Project_Overview/Project_Overview.docx",
+   "kind": "file",
+   "size": 251402
+  },
+  {
+   "path": "01_Project_Overview/Project_Overview.pdf",
+   "kind": "file",
+   "size": 235632,
+   "note": "PDF of Project_Overview.docx"
+  },
+  {
+   "path": "02_Scripts/00_PM66_FINALWORKING_TJ.gh",
+   "kind": "file",
+   "size": 501812
+  },
+  {
+   "path": "02_Scripts/00_PM_66_FINALWORKING.3dm",
+   "kind": "file",
+   "size": 3452414
+  },
+  {
+   "path": "02_Scripts/Owens_10_1_EnergySimulation_ProgramingInputDevelopment.ipynb",
+   "kind": "file",
+   "size": 1144024
+  },
+  {
+   "path": "02_Scripts/Owens_10_2_EnergySimulation_IterationSampling.ipynb",
+   "kind": "file",
+   "size": 2124758
+  },
+  {
+   "path": "02_Scripts/Owens_11_1_EnergySimulation_ResultsExplorer.ipynb",
+   "kind": "file",
+   "size": 6782627
+  },
+  {
+   "path": "03_Datasets/CBM_LCCA_Sample_Pool_n200.xlsx",
+   "kind": "file",
+   "size": 21125
+  },
+  {
+   "path": "03_Datasets/PM66_ASSETLIST.xlsx",
+   "kind": "file",
+   "size": 11512
+  },
+  {
+   "path": "03_Datasets/building_program.xlsx",
+   "kind": "file",
+   "size": 190723
+  },
+  {
+   "path": "03_Datasets/data_output_edit.csv",
+   "kind": "file",
+   "size": 16897
+  },
+  {
+   "path": "03_Datasets/simulation_results_report.xlsx",
+   "kind": "file",
+   "size": 36308
+  },
+  {
+   "path": "04_Figures/Fig_1_Framework_Workflow.pdf",
+   "kind": "file",
+   "size": 85009,
+   "note": "PDF of Fig_1_Framework_Workflow.pptx"
+  },
+  {
+   "path": "04_Figures/Fig_1_Framework_Workflow.pptx",
+   "kind": "file",
+   "size": 199086
+  },
+  {
+   "path": "04_Figures/Fig_2_Building_Geo.jpg",
+   "kind": "image",
+   "size": 49179
+  },
+  {
+   "path": "04_Figures/Fig_3_input_heatmap.png",
+   "kind": "image",
+   "size": 65455
+  },
+  {
+   "path": "04_Figures/Fig_4_input_parameters.png",
+   "kind": "image",
+   "size": 69839
+  },
+  {
+   "path": "04_Figures/Fig_5_scatter_Annual_Energy_Penalty.jpg",
+   "kind": "image",
+   "size": 214293
+  },
+  {
+   "path": "04_Figures/Fig_6_sensitivity.jpg",
+   "kind": "image",
+   "size": 223981
+  },
+  {
+   "path": "04_Figures/Fig_7_tradeoff.jpg",
+   "kind": "image",
+   "size": 269005
+  },
+  {
+   "path": "04_Figures/Fig_8_best_worst_Annual_Energy_Penalty.jpg",
+   "kind": "image",
+   "size": 72217
+  },
+  {
+   "path": "05_Poster/TJ_ShowMeResearchWeek_poster.pdf",
+   "kind": "file",
+   "size": 1610677
+  },
+  {
+   "path": "05_Poster/TJ_ShowMeResearchWeek_poster.pptx",
+   "kind": "file",
+   "size": 1680454
+  },
+  {
+   "path": "06_Report/Final_Report.docx",
+   "kind": "file",
+   "size": 769449
+  },
+  {
+   "path": "06_Report/Final_Report.pdf",
+   "kind": "file",
+   "size": 729223,
+   "note": "PDF of Final_Report.docx"
+  }
+ ],
+ "omitted": []
+}

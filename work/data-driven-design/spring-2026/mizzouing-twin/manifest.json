@@ -1,0 +1,199 @@
+{
+ "files": [
+  {
+   "path": "00_Project_Cover/MizzouingTwin.png",
+   "kind": "image",
+   "size": 180729
+  },
+  {
+   "path": "01_Project_Overview/Project_Overview_MizzouingTwin.docx",
+   "kind": "file",
+   "size": 1122149
+  },
+  {
+   "path": "01_Project_Overview/Project_Overview_MizzouingTwin.pdf",
+   "kind": "file",
+   "size": 774682,
+   "note": "PDF of Project_Overview_MizzouingTwin.docx"
+  },
+  {
+   "path": "02_Scripts/Updated-Apt205.gh",
+   "kind": "file",
+   "size": 879915
+  },
+  {
+   "path": "02_Scripts/Updated-Obiduls-MizTwin.gh",
+   "kind": "file",
+   "size": 322560
+  },
+  {
+   "path": "03_Datasets/Hawthorne_Apt205.xlsx",
+   "kind": "file",
+   "size": 364699
+  },
+  {
+   "path": "03_Datasets/Hawthorne_Apt215.xlsx",
+   "kind": "file",
+   "size": 2073853
+  },
+  {
+   "path": "03_Datasets/Hawthorne_Apt218.xlsx",
+   "kind": "file",
+   "size": 1030194
+  },
+  {
+   "path": "03_Datasets/Hawthorne_Apt306.xlsx",
+   "kind": "file",
+   "size": 1041097
+  },
+  {
+   "path": "03_Datasets/Hawthorne_Apt309.xlsx",
+   "kind": "file",
+   "size": 1668664
+  },
+  {
+   "path": "03_Datasets/Hawthorne_Apt322.xlsx",
+   "kind": "file",
+   "size": 1035486
+  },
+  {
+   "path": "03_Datasets/Hawthorne_Apt406.xlsx",
+   "kind": "file",
+   "size": 1053352
+  },
+  {
+   "path": "03_Datasets/Hawthorne_Apt409.xlsx",
+   "kind": "file",
+   "size": 1041953
+  },
+  {
+   "path": "03_Datasets/Hawthorne_Apt415.xlsx",
+   "kind": "file",
+   "size": 1039440
+  },
+  {
+   "path": "03_Datasets/Hawthorne_Apt420.xlsx",
+   "kind": "file",
+   "size": 260454
+  },
+  {
+   "path": "04_Figures/1.jpg",
+   "kind": "image",
+   "size": 213328
+  },
+  {
+   "path": "04_Figures/3d-frame.png",
+   "kind": "image",
+   "size": 180729
+  },
+  {
+   "path": "04_Figures/Hawthorne-energy-model.png",
+   "kind": "image",
+   "size": 300573
+  },
+  {
+   "path": "04_Figures/Hawthorne-pic.jpg",
+   "kind": "image",
+   "size": 254498
+  },
+  {
+   "path": "04_Figures/Screenshot-2026-02-25-171934.png",
+   "kind": "image",
+   "size": 78361
+  },
+  {
+   "path": "04_Figures/Simulation-workflow.png",
+   "kind": "image",
+   "size": 39754
+  },
+  {
+   "path": "04_Figures/Used-in-ShowMe/2.png",
+   "kind": "image",
+   "size": 100270
+  },
+  {
+   "path": "04_Figures/Used-in-ShowMe/Canvas-at-12-03-25.jpg",
+   "kind": "image",
+   "size": 153935
+  },
+  {
+   "path": "04_Figures/Used-in-ShowMe/fr.jpg",
+   "kind": "image",
+   "size": 54954
+  },
+  {
+   "path": "04_Figures/Used-in-ShowMe/fr1.jpg",
+   "kind": "image",
+   "size": 150160
+  },
+  {
+   "path": "04_Figures/Used-in-ShowMe/frame-DT.jpg",
+   "kind": "image",
+   "size": 100730
+  },
+  {
+   "path": "04_Figures/Used-in-ShowMe/plot.jpg",
+   "kind": "image",
+   "size": 183139
+  },
+  {
+   "path": "04_Figures/frame-and-HB-model.png",
+   "kind": "image",
+   "size": 180729
+  },
+  {
+   "path": "04_Figures/framework_diagrams.pdf",
+   "kind": "file",
+   "size": 85401,
+   "note": "PDF of framework_diagrams.pptx"
+  },
+  {
+   "path": "04_Figures/framework_diagrams.pptx",
+   "kind": "file",
+   "size": 27429
+  },
+  {
+   "path": "04_Figures/haw1.jpg",
+   "kind": "image",
+   "size": 317802
+  },
+  {
+   "path": "04_Figures/hawthorne-carmon.png",
+   "kind": "image",
+   "size": 572113
+  },
+  {
+   "path": "04_Figures/system-workflow.png",
+   "kind": "image",
+   "size": 157094
+  },
+  {
+   "path": "05_Poster/A-Machine-Learning-Enhanced-Digital-Twin-Framework-for-EnergyCarbon-Prediction-in-Multi-Family-Housing_Md-Obidul_poster.pdf",
+   "kind": "file",
+   "size": 1693718
+  },
+  {
+   "path": "05_Poster/A-Machine-Learning-Enhanced-Digital-Twin-Framework-for-EnergyCarbon-Prediction-in-Multi-Family-Housing_Md-Obidul_poster.pptx",
+   "kind": "file",
+   "size": 3313045
+  },
+  {
+   "path": "06_Report/Paper_Hawthorne.docx",
+   "kind": "file",
+   "size": 1619096
+  },
+  {
+   "path": "06_Report/Paper_Hawthorne.pdf",
+   "kind": "file",
+   "size": 892432,
+   "note": "PDF of Paper_Hawthorne.docx"
+  }
+ ],
+ "omitted": [
+  {
+   "path": "02_Scripts/Hawthorne project.rvt",
+   "why": "source file for desktop software",
+   "size": 45617152
+  }
+ ]
+}

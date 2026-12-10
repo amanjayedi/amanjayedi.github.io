@@ -4,7 +4,8 @@ import { courses, philosophy } from "@/content/teaching";
 export const metadata = { title: "Teaching" };
 
 export default function Teaching() {
-  const groups = ["University of Missouri", "Ahsanullah University of Science and Technology"] as const;
+  const groups = ["University of Missouri", "Bangladesh University of Engineering and Technology", "Ahsanullah University of Science and Technology"] as const;
+  const label = { "University of Missouri": "University of Missouri, Department of Architectural Studies", "Bangladesh University of Engineering and Technology": "Bangladesh University of Engineering and Technology, Dhaka (co-taught)", "Ahsanullah University of Science and Technology": "Ahsanullah University of Science and Technology, Dhaka" };
   return (
     <>
       <div className="philo">
@@ -21,7 +22,7 @@ export default function Teaching() {
       </div>
       {groups.map((g) => (
         <section key={g}>
-          <p className="sec">{g === "University of Missouri" ? "University of Missouri, Department of Architectural Studies" : "Ahsanullah University of Science and Technology, Dhaka"}</p>
+          <p className="sec">{label[g]}</p>
           <div className="grid">
             {courses.filter((c) => c.institution === g).map((c) => (
               <Card key={c.slug} href={`/teaching/${c.slug}/`} cover={c.cover} title={c.title} year={c.terms} short={c.short} />

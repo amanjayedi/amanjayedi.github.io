@@ -1,0 +1,187 @@
+{
+ "files": [
+  {
+   "path": "00_Project_Cover/Old-Walls_New-Lights.jpg",
+   "kind": "image",
+   "size": 123420
+  },
+  {
+   "path": "01_Project_Overview/Amelunke_Project_Overview_Daylighting_Retrofit_with_Figures.docx",
+   "kind": "file",
+   "size": 2302309
+  },
+  {
+   "path": "01_Project_Overview/Amelunke_Project_Overview_Daylighting_Retrofit_with_Figures.pdf",
+   "kind": "file",
+   "size": 652608,
+   "note": "PDF of Amelunke_Project_Overview_Daylighting_Retrofit_with_Figures.docx"
+  },
+  {
+   "path": "02_Scripts/10_2_EnergySimulation_IterationSampling_.ipynb",
+   "kind": "file",
+   "size": 15191
+  },
+  {
+   "path": "02_Scripts/3dModel-2.stl",
+   "kind": "file",
+   "size": 8184
+  },
+  {
+   "path": "02_Scripts/Josh_uptown_aman_MAC.gh",
+   "kind": "file",
+   "size": 168552
+  },
+  {
+   "path": "02_Scripts/Uptown.3dm",
+   "kind": "file",
+   "size": 3645839
+  },
+  {
+   "path": "02_Scripts/Uptown.gh",
+   "kind": "file",
+   "size": 162276
+  },
+  {
+   "path": "02_Scripts/Uptown_MAC.3dm",
+   "kind": "file",
+   "size": 3645839
+  },
+  {
+   "path": "03_Datasets/iterations-animation.mp4",
+   "kind": "video",
+   "size": 3261928,
+   "note": "500 simulation frames as an animation"
+  },
+  {
+   "path": "03_Datasets/josh_iterations_pool.xlsx",
+   "kind": "file",
+   "size": 34635
+  },
+  {
+   "path": "03_Datasets/josh_iterations_results.csv",
+   "kind": "file",
+   "size": 34621
+  },
+  {
+   "path": "04_Figures/Aerial_context.jpg",
+   "kind": "image",
+   "size": 323222
+  },
+  {
+   "path": "04_Figures/Baseline_Poster.png",
+   "kind": "image",
+   "size": 311007
+  },
+  {
+   "path": "04_Figures/Building_to_Model.jpg",
+   "kind": "image",
+   "size": 206438
+  },
+  {
+   "path": "04_Figures/Input_Distributions.png",
+   "kind": "image",
+   "size": 255232
+  },
+  {
+   "path": "04_Figures/Life_Cycle_Analysis.jpg",
+   "kind": "image",
+   "size": 218799
+  },
+  {
+   "path": "04_Figures/MU_500_iterations.png",
+   "kind": "image",
+   "size": 33841
+  },
+  {
+   "path": "04_Figures/Output_Distributions.png",
+   "kind": "image",
+   "size": 119808
+  },
+  {
+   "path": "04_Figures/Poster_Project_Workflow.png",
+   "kind": "image",
+   "size": 241000
+  },
+  {
+   "path": "04_Figures/Project_Workflow.jpg",
+   "kind": "image",
+   "size": 188280
+  },
+  {
+   "path": "04_Figures/Results_Poster.png",
+   "kind": "image",
+   "size": 639167
+  },
+  {
+   "path": "04_Figures/Retrofit_Poster.png",
+   "kind": "image",
+   "size": 139198
+  },
+  {
+   "path": "04_Figures/Rhino-iterations-MU.png",
+   "kind": "image",
+   "size": 252240
+  },
+  {
+   "path": "04_Figures/Rhino3d_500_Iterations.jpg",
+   "kind": "image",
+   "size": 138240
+  },
+  {
+   "path": "04_Figures/Rhino3d_iterations_1.png",
+   "kind": "image",
+   "size": 336258
+  },
+  {
+   "path": "04_Figures/Seneitivity_ranking.png",
+   "kind": "image",
+   "size": 65046
+  },
+  {
+   "path": "04_Figures/Table1_paper.jpg",
+   "kind": "image",
+   "size": 144726
+  },
+  {
+   "path": "04_Figures/Workflow_Metrics.png",
+   "kind": "image",
+   "size": 340691
+  },
+  {
+   "path": "04_Figures/scatter_plot_results.png",
+   "kind": "image",
+   "size": 178038
+  },
+  {
+   "path": "04_Figures/woekflow_paper.jpg",
+   "kind": "image",
+   "size": 153331
+  },
+  {
+   "path": "05_Poster/ARCHST_7325_AMELUNKE_POSTER.pdf",
+   "kind": "file",
+   "size": 12232978
+  },
+  {
+   "path": "06_Report/phd_ms_FinalSubmision_Josh.pdf",
+   "kind": "file",
+   "size": 1044477
+  },
+  {
+   "path": "07_Dashboard/index.html",
+   "kind": "file",
+   "size": 2849085
+  },
+  {
+   "path": "07_Dashboard/qr-code.svg",
+   "kind": "file",
+   "size": 64453
+  }
+ ],
+ "omitted": [
+  {
+   "path": "03_Datasets/iterations animation mac",
+   "why": "duplicate frames"
+  }
+ ]
+}

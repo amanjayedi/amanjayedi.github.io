@@ -1,0 +1,152 @@
+{
+ "files": [
+  {
+   "path": "00_Project_Cover/Rec_HVACSim.jpg",
+   "kind": "image",
+   "size": 146732
+  },
+  {
+   "path": "01_Project_Overview/Project-Summary.docx",
+   "kind": "file",
+   "size": 1054795
+  },
+  {
+   "path": "01_Project_Overview/Project-Summary.pdf",
+   "kind": "file",
+   "size": 489239,
+   "note": "PDF of Project-Summary.docx"
+  },
+  {
+   "path": "02_Scripts/00_MizzouRec_Occupancy_Utility_Analysis.ipynb",
+   "kind": "file",
+   "size": 3218114
+  },
+  {
+   "path": "02_Scripts/01_MizzouRec_BuildingProgram_Schedule_Generator.ipynb",
+   "kind": "file",
+   "size": 31592
+  },
+  {
+   "path": "02_Scripts/02_MizzouRec_EnergyAnalysis_Dashboard.ipynb",
+   "kind": "file",
+   "size": 8874545
+  },
+  {
+   "path": "02_Scripts/MizzouRecEnergyModelScriptbyObidul.gh",
+   "kind": "file",
+   "size": 338390
+  },
+  {
+   "path": "02_Scripts/MizzouRec_BuildingProgram_Schedule_Generator.ipynb",
+   "kind": "file",
+   "size": 38214
+  },
+  {
+   "path": "03_Datasets/Jan2024-to-Dec2025-Counts---ALL.xlsx",
+   "kind": "file",
+   "size": 1030138
+  },
+  {
+   "path": "03_Datasets/MizzouRec_2025_ALL-Spaces_Hourly.xlsx",
+   "kind": "file",
+   "size": 696773
+  },
+  {
+   "path": "03_Datasets/MizzouRec_2025_Complete.xlsx",
+   "kind": "file",
+   "size": 137576
+  },
+  {
+   "path": "03_Datasets/MizzouRec_2025_Filtered.xlsx",
+   "kind": "file",
+   "size": 103066
+  },
+  {
+   "path": "03_Datasets/MizzouRec_2025_HourlyCounts---Cardio-Gallery.xlsx",
+   "kind": "file",
+   "size": 191814
+  },
+  {
+   "path": "03_Datasets/MizzouRec_2025_HourlyCounts---Courts.xlsx",
+   "kind": "file",
+   "size": 184900
+  },
+  {
+   "path": "03_Datasets/MizzouRec_2025_HourlyCounts---Weight-Room.xlsx",
+   "kind": "file",
+   "size": 191941
+  },
+  {
+   "path": "03_Datasets/MizzouRec_Utilities.xlsx",
+   "kind": "file",
+   "size": 14228
+  },
+  {
+   "path": "03_Datasets/square-footage_MizzouRec.xlsx",
+   "kind": "file",
+   "size": 23715
+  },
+  {
+   "path": "04_Figures/Figure01_Final_Results.jpg",
+   "kind": "image",
+   "size": 146732
+  },
+  {
+   "path": "04_Figures/Figure02_StaticvsDynamic_Comparison.jpg",
+   "kind": "image",
+   "size": 370603
+  },
+  {
+   "path": "04_Figures/Figure03_Thermal.Comfort.jpg",
+   "kind": "image",
+   "size": 112725
+  },
+  {
+   "path": "04_Figures/Figure04_Workflows.png",
+   "kind": "image",
+   "size": 16349
+  },
+  {
+   "path": "04_Figures/Figure05_OccupancyChart.png",
+   "kind": "image",
+   "size": 100688
+  },
+  {
+   "path": "04_Figures/Figure06_RecModel.png",
+   "kind": "image",
+   "size": 28520
+  },
+  {
+   "path": "04_Figures/Figure07_RecModel2.png",
+   "kind": "image",
+   "size": 84421
+  },
+  {
+   "path": "05_Poster/Poster_Final.pdf",
+   "kind": "file",
+   "size": 999097
+  },
+  {
+   "path": "05_Poster/Poster_Source.pdf",
+   "kind": "file",
+   "size": 771771,
+   "note": "PDF of Poster_Source.pptx"
+  },
+  {
+   "path": "05_Poster/Poster_Source.pptx",
+   "kind": "file",
+   "size": 894950
+  },
+  {
+   "path": "06_Report/FinalReport.pdf",
+   "kind": "file",
+   "size": 7994190
+  },
+  {
+   "path": "07_Dashboard/Dashboard.Link.png",
+   "kind": "image",
+   "size": 34747
+  }
+ ],
+ "omitted": []
+}

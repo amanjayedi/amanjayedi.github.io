@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/0u84vup5zhfg-.css","style"]
+:HC["/",""]
+:HL["https://use.typekit.net/oip7glk.css","style"]
+:HL["/work/data-driven-design/spring-2026/rec-daylighting/00_Project_Cover/Rec-Center-daylighting-condition.png","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"work","t":"d","k":"rec-daylighting","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"data-driven-design","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"teaching","h":96,"c":"$Q2"}]]
+0:{"b":"3YkTOqnDwAYgH6fbvk60z","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

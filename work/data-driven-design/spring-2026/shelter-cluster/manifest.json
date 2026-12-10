@@ -1,0 +1,315 @@
+{
+ "files": [
+  {
+   "path": "00_Project_Cover/Project-Cover-Picture.jpg",
+   "kind": "image",
+   "size": 131531
+  },
+  {
+   "path": "01_Project_Overview/Project_Overview.docx",
+   "kind": "file",
+   "size": 2461739
+  },
+  {
+   "path": "01_Project_Overview/Project_Overview.pdf",
+   "kind": "file",
+   "size": 1128529,
+   "note": "PDF of Project_Overview.docx"
+  },
+  {
+   "path": "02_Scripts/10_1_EnergySimulation_ProgramingInputDevelopment.ipynb",
+   "kind": "file",
+   "size": 996056
+  },
+  {
+   "path": "02_Scripts/10_2_EnergySimulation_IterationSampling-3.ipynb",
+   "kind": "file",
+   "size": 1593458
+  },
+  {
+   "path": "02_Scripts/11_1_EnergySimulation_ResultsExplorer_RevisedforAnindita.ipynb",
+   "kind": "file",
+   "size": 3925004
+  },
+  {
+   "path": "02_Scripts/11_2_EnergySimulation_Dashboard_RevisedforAnindita.ipynb",
+   "kind": "file",
+   "size": 1693833
+  },
+  {
+   "path": "02_Scripts/Anindita_RohingyaCamp.gh",
+   "kind": "file",
+   "size": 450929
+  },
+  {
+   "path": "02_Scripts/Anindita_RohingyaCamp_aman.gh",
+   "kind": "file",
+   "size": 10058867
+  },
+  {
+   "path": "02_Scripts/iteration-for-rohingya.gh",
+   "kind": "file",
+   "size": 10067187
+  },
+  {
+   "path": "02_Scripts/iterations_rohingya.3dm",
+   "kind": "file",
+   "size": 9187978
+  },
+  {
+   "path": "03_Datasets/building_program-1.xlsx",
+   "kind": "file",
+   "size": 211634
+  },
+  {
+   "path": "03_Datasets/data.csv",
+   "kind": "file",
+   "size": 129453
+  },
+  {
+   "path": "03_Datasets/for-poster_8.1-sequence-simulation-from-the-whole-site_rohingya-camp.xlsx",
+   "kind": "file",
+   "size": 117328
+  },
+  {
+   "path": "03_Datasets/iterations_rohingya_1000_updatedsimulation_summary.xlsx",
+   "kind": "file",
+   "size": 144120
+  },
+  {
+   "path": "04_Figures/Analysis/Dashboard_Context.png",
+   "kind": "image",
+   "size": 486570
+  },
+  {
+   "path": "04_Figures/Analysis/Dashboard_Explorer.png",
+   "kind": "image",
+   "size": 77302
+  },
+  {
+   "path": "04_Figures/Analysis/Dashboard_Overview.png",
+   "kind": "image",
+   "size": 74859
+  },
+  {
+   "path": "04_Figures/Analysis/Dashboard_Parellel.jpg",
+   "kind": "image",
+   "size": 199729
+  },
+  {
+   "path": "04_Figures/Analysis/Dashboard_Performance.png",
+   "kind": "image",
+   "size": 63385
+  },
+  {
+   "path": "04_Figures/Analysis/Dashboard_Sensitivity.png",
+   "kind": "image",
+   "size": 74686
+  },
+  {
+   "path": "04_Figures/Analysis/Dashboard_Trade-off.png",
+   "kind": "image",
+   "size": 237176
+  },
+  {
+   "path": "04_Figures/Analysis/iterations-animation.mp4",
+   "kind": "video",
+   "size": 13394162,
+   "note": "998 simulation frames as an animation"
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated01_output_distributions.png",
+   "kind": "image",
+   "size": 69792
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated02_input_distributions.png",
+   "kind": "image",
+   "size": 80656
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated03_correlation_heatmap.png",
+   "kind": "image",
+   "size": 122862
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated04_scatter_EUI.jpg",
+   "kind": "image",
+   "size": 137812
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated04_scatter_percentage_of_comfort_time.jpg",
+   "kind": "image",
+   "size": 169164
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated04_scatter_sDA.jpg",
+   "kind": "image",
+   "size": 141108
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated05_context_comparison.png",
+   "kind": "image",
+   "size": 58681
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated06_density_vs_EUI_contexts.png",
+   "kind": "image",
+   "size": 640271
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated07_orientation_boxplots.png",
+   "kind": "image",
+   "size": 81681
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated08_floors_boxplots.png",
+   "kind": "image",
+   "size": 80907
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated09_parallel_coordinates.jpg",
+   "kind": "image",
+   "size": 360715
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated09_pareto_3objective.jpg",
+   "kind": "image",
+   "size": 153226
+  },
+  {
+   "path": "04_Figures/Analysis/iterations_rohingya_1000_updated10_pareto_front.png",
+   "kind": "image",
+   "size": 225172
+  },
+  {
+   "path": "04_Figures/Poster-Report/Clusters.png",
+   "kind": "image",
+   "size": 530599
+  },
+  {
+   "path": "04_Figures/Poster-Report/Fig3_sensitivity.jpg",
+   "kind": "image",
+   "size": 106399
+  },
+  {
+   "path": "04_Figures/Poster-Report/Method-infographic-diagram.png",
+   "kind": "image",
+   "size": 46270
+  },
+  {
+   "path": "04_Figures/Poster-Report/Proposed-Framework-Workflow-Diagram_FINAL_UPDATED.png",
+   "kind": "image",
+   "size": 34309
+  },
+  {
+   "path": "04_Figures/Poster-Report/Two-sites.png",
+   "kind": "image",
+   "size": 141681
+  },
+  {
+   "path": "04_Figures/Poster-Report/final_figA_baseline_monthly.png",
+   "kind": "image",
+   "size": 239571
+  },
+  {
+   "path": "04_Figures/Poster-Report/final_figC_density_eui.png",
+   "kind": "image",
+   "size": 399298
+  },
+  {
+   "path": "04_Figures/Poster-Report/id1_1.png",
+   "kind": "image",
+   "size": 402474
+  },
+  {
+   "path": "04_Figures/Poster-Report/iterations_rohingya_1000_updated01_output_distributions.png",
+   "kind": "image",
+   "size": 69792
+  },
+  {
+   "path": "04_Figures/Poster-Report/iterations_rohingya_1000_updated04_scatter_EUI.jpg",
+   "kind": "image",
+   "size": 137812
+  },
+  {
+   "path": "04_Figures/Poster-Report/iterations_rohingya_1000_updated04_scatter_percentage_of_comfort_time.jpg",
+   "kind": "image",
+   "size": 169164
+  },
+  {
+   "path": "04_Figures/Poster-Report/iterations_rohingya_1000_updated04_scatter_sDA.jpg",
+   "kind": "image",
+   "size": 141108
+  },
+  {
+   "path": "04_Figures/Poster-Report/iterations_rohingya_1000_updated05_context_comparison.png",
+   "kind": "image",
+   "size": 58681
+  },
+  {
+   "path": "04_Figures/Poster-Report/iterations_rohingya_1000_updated06_density_vs_EUI_contexts.png",
+   "kind": "image",
+   "size": 640271
+  },
+  {
+   "path": "04_Figures/Poster-Report/iterations_rohingya_1000_updated07_orientation_boxplots.png",
+   "kind": "image",
+   "size": 81681
+  },
+  {
+   "path": "04_Figures/Poster-Report/iterations_rohingya_1000_updated08_floors_boxplots.png",
+   "kind": "image",
+   "size": 80907
+  },
+  {
+   "path": "04_Figures/Poster-Report/poster_fig2_sda_eui.png",
+   "kind": "image",
+   "size": 452789
+  },
+  {
+   "path": "05_Poster/Show-Me-Research-Week_Poster-Presentaion.pdf",
+   "kind": "file",
+   "size": 1411341,
+   "note": "PDF of Show-Me-Research-Week_Poster-Presentaion.pptx"
+  },
+  {
+   "path": "05_Poster/Show-Me-Research-Week_Poster-Presentaion.pptx",
+   "kind": "file",
+   "size": 2107046
+  },
+  {
+   "path": "05_Poster/Show-Me-Research-Week_Poster-Presentaion_Anindita-Jamie.pdf",
+   "kind": "file",
+   "size": 1472466
+  },
+  {
+   "path": "06_Report/Final-Report.docx",
+   "kind": "file",
+   "size": 2572627
+  },
+  {
+   "path": "06_Report/Final-Report.pdf",
+   "kind": "file",
+   "size": 1516191,
+   "note": "PDF of Final-Report.docx"
+  },
+  {
+   "path": "07_Dashboard/Interactive-Dashboard-Link.txt",
+   "kind": "file",
+   "size": 274
+  },
+  {
+   "path": "07_Dashboard/dashboard_qr_code.png.jpg",
+   "kind": "image",
+   "size": 79977
+  }
+ ],
+ "omitted": [
+  {
+   "path": "02_Scripts/Anindita_RohingyaCampUpdate.3dm",
+   "why": "too large for the website",
+   "size": 107882001
+  }
+ ]
+}

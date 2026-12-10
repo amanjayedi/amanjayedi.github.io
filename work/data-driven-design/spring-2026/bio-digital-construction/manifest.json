@@ -1,0 +1,265 @@
+{
+ "files": [
+  {
+   "path": "00_Project_Cover/cultivation_tube_edited_combined_rasters_MIZ.pdf",
+   "kind": "file",
+   "size": 8010265
+  },
+  {
+   "path": "01_Project_Overview/Bioplastic_Substitution_Opportunities.docx",
+   "kind": "file",
+   "size": 30979
+  },
+  {
+   "path": "01_Project_Overview/Bioplastic_Substitution_Opportunities.pdf",
+   "kind": "file",
+   "size": 103321,
+   "note": "PDF of Bioplastic_Substitution_Opportunities.docx"
+  },
+  {
+   "path": "01_Project_Overview/Mushroom_Cultivation_Research_Sources.docx",
+   "kind": "file",
+   "size": 27332
+  },
+  {
+   "path": "01_Project_Overview/Mushroom_Cultivation_Research_Sources.pdf",
+   "kind": "file",
+   "size": 18632,
+   "note": "PDF of Mushroom_Cultivation_Research_Sources.docx"
+  },
+  {
+   "path": "01_Project_Overview/Mushroom_Environmental_Optimization_Breakdown.docx",
+   "kind": "file",
+   "size": 29369
+  },
+  {
+   "path": "01_Project_Overview/Mushroom_Environmental_Optimization_Breakdown.pdf",
+   "kind": "file",
+   "size": 57184,
+   "note": "PDF of Mushroom_Environmental_Optimization_Breakdown.docx"
+  },
+  {
+   "path": "01_Project_Overview/ash-explanation.txt",
+   "kind": "file",
+   "size": 1720
+  },
+  {
+   "path": "01_Project_Overview/project_overview.docx",
+   "kind": "file",
+   "size": 28767
+  },
+  {
+   "path": "01_Project_Overview/project_overview.pdf",
+   "kind": "file",
+   "size": 60419,
+   "note": "PDF of project_overview.docx"
+  },
+  {
+   "path": "02_Scripts/4085-cap-top-test-tolerance.3dm",
+   "kind": "file",
+   "size": 480664
+  },
+  {
+   "path": "02_Scripts/concrete-mold-project-bake.3dm",
+   "kind": "file",
+   "size": 2584594
+  },
+  {
+   "path": "02_Scripts/conduite-script.gh",
+   "kind": "file",
+   "size": 37620
+  },
+  {
+   "path": "02_Scripts/cultivation_tube_BAKED.3dm",
+   "kind": "file",
+   "size": 22582982
+  },
+  {
+   "path": "02_Scripts/cultivation_tube_BAKED_OP_2.3dm",
+   "kind": "file",
+   "size": 18401122
+  },
+  {
+   "path": "02_Scripts/cultivation_tube_BAKED_OP_3.3dm",
+   "kind": "file",
+   "size": 5157689
+  },
+  {
+   "path": "02_Scripts/cultivation_tube_script.gh",
+   "kind": "file",
+   "size": 103902
+  },
+  {
+   "path": "02_Scripts/graphic_model.gh",
+   "kind": "file",
+   "size": 25638
+  },
+  {
+   "path": "02_Scripts/lattice_success.gh",
+   "kind": "file",
+   "size": 16221
+  },
+  {
+   "path": "02_Scripts/mycellium-graphic-script.gh",
+   "kind": "file",
+   "size": 14417
+  },
+  {
+   "path": "02_Scripts/script-concrete-fastener.gh",
+   "kind": "file",
+   "size": 55223
+  },
+  {
+   "path": "02_Scripts/test_script_1.gh",
+   "kind": "file",
+   "size": 23407
+  },
+  {
+   "path": "02_Scripts/test_script_2.gh",
+   "kind": "file",
+   "size": 16373
+  },
+  {
+   "path": "02_Scripts/test_script_3.gh",
+   "kind": "file",
+   "size": 23478
+  },
+  {
+   "path": "02_Scripts/test_script_4.gh",
+   "kind": "file",
+   "size": 28081
+  },
+  {
+   "path": "02_Scripts/test_script_5.gh",
+   "kind": "file",
+   "size": 44948
+  },
+  {
+   "path": "02_Scripts/tube_lattice_intigration.gh",
+   "kind": "file",
+   "size": 113660
+  },
+  {
+   "path": "03_Datasets/Black-and-White-Simple-Business-QR-Code-Square-Sticker-1.pdf",
+   "kind": "file",
+   "size": 83037
+  },
+  {
+   "path": "03_Datasets/Black-and-White-Simple-Business-QR-Code-Square-Sticker-2.pdf",
+   "kind": "file",
+   "size": 80970
+  },
+  {
+   "path": "03_Datasets/Black-and-White-Simple-Business-QR-Code-Square-Sticker-3.pdf",
+   "kind": "file",
+   "size": 84995
+  },
+  {
+   "path": "03_Datasets/Black-and-White-Simple-Business-QR-Code-Square-Sticker.pdf",
+   "kind": "file",
+   "size": 89583
+  },
+  {
+   "path": "03_Datasets/KARMBA-COMBINED-VECTOR-WORK.jpg",
+   "kind": "image",
+   "size": 613750
+  },
+  {
+   "path": "04_Figures/Artboard-1.jpg",
+   "kind": "image",
+   "size": 94853
+  },
+  {
+   "path": "04_Figures/KARMBA-COMBINED-VECTOR-WORK.jpg",
+   "kind": "image",
+   "size": 613750
+  },
+  {
+   "path": "04_Figures/Screenshot-2026-04-07-103339.png",
+   "kind": "image",
+   "size": 316959
+  },
+  {
+   "path": "04_Figures/Screenshot-2026-04-07-112517.png",
+   "kind": "image",
+   "size": 197891
+  },
+  {
+   "path": "04_Figures/Screenshot-2026-04-07-112731.png",
+   "kind": "image",
+   "size": 108787
+  },
+  {
+   "path": "04_Figures/Screenshot-2026-04-07-112810.png",
+   "kind": "image",
+   "size": 108371
+  },
+  {
+   "path": "04_Figures/clamp-form-graphic-main.jpg",
+   "kind": "image",
+   "size": 276161
+  },
+  {
+   "path": "04_Figures/concrete-form-graphic-main.jpg",
+   "kind": "image",
+   "size": 93685
+  },
+  {
+   "path": "04_Figures/conduit-form-graphic-main.jpg",
+   "kind": "image",
+   "size": 273295
+  },
+  {
+   "path": "04_Figures/storage-form-graphic-main.jpg",
+   "kind": "image",
+   "size": 213038
+  },
+  {
+   "path": "05_Poster/ASH-working-research-poster-lance.pdf",
+   "kind": "file",
+   "size": 16672236
+  },
+  {
+   "path": "06_Report/4325-ash-scholars-report.pdf",
+   "kind": "file",
+   "size": 18167782
+  },
+  {
+   "path": "07_Dashboard/20251215_163320000_iOS.mp4",
+   "kind": "video",
+   "size": 1201783
+  },
+  {
+   "path": "07_Dashboard/20251215_165430000_iOS.mp4",
+   "kind": "video",
+   "size": 2683114
+  },
+  {
+   "path": "07_Dashboard/20251215_172409000_iOS.mp4",
+   "kind": "video",
+   "size": 1487091
+  },
+  {
+   "path": "07_Dashboard/6414C6A3-8441-4C62-B4E2-E68AAE9496AC.mp4",
+   "kind": "video",
+   "size": 4153850
+  },
+  {
+   "path": "07_Dashboard/C2842ACA-6E9B-48A8-BE1A-3DF6D7650C3F.mp4",
+   "kind": "video",
+   "size": 2081020
+  }
+ ],
+ "omitted": [
+  {
+   "path": "06_Report/4325-ash-scholars-report.indd",
+   "why": "source file for desktop software",
+   "size": 7593984
+  },
+  {
+   "path": "07_Dashboard/cultivation_tube_video.aep",
+   "why": "source file for desktop software",
+   "size": 368829
+  }
+ ]
+}

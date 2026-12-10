@@ -1,0 +1,139 @@
+{
+ "files": [
+  {
+   "path": "00_Project_Cover/Project-Cover.jpg",
+   "kind": "image",
+   "size": 204024
+  },
+  {
+   "path": "01_Project_Overview/Project-Overview.docx",
+   "kind": "file",
+   "size": 1201749
+  },
+  {
+   "path": "01_Project_Overview/Project-Overview.pdf",
+   "kind": "file",
+   "size": 526267,
+   "note": "PDF of Project-Overview.docx"
+  },
+  {
+   "path": "01_Project_Overview/Thermal_Comfort_Project_Overview.docx",
+   "kind": "file",
+   "size": 24509
+  },
+  {
+   "path": "01_Project_Overview/Thermal_Comfort_Project_Overview.pdf",
+   "kind": "file",
+   "size": 85504,
+   "note": "PDF of Thermal_Comfort_Project_Overview.docx"
+  },
+  {
+   "path": "02_Scripts/Daylight_Energy_Thermal_1Yr.gh",
+   "kind": "file",
+   "size": 288381
+  },
+  {
+   "path": "03_Datasets/final_combined_data.xlsx",
+   "kind": "file",
+   "size": 23812
+  },
+  {
+   "path": "04_Figures/Figure1_Dualcomfortscore.png",
+   "kind": "image",
+   "size": 155422
+  },
+  {
+   "path": "04_Figures/Figure2_South-Glazing-Ratio-and-the-Dual-Comfort-Sweet-Spot.png",
+   "kind": "image",
+   "size": 260492
+  },
+  {
+   "path": "04_Figures/Figure3_Shading-Depth---sDA-Loss-vs.-Comfort-Gain.png",
+   "kind": "image",
+   "size": 100220
+  },
+  {
+   "path": "04_Figures/Sim1_AZ.png",
+   "kind": "image",
+   "size": 163245
+  },
+  {
+   "path": "04_Figures/Sim1_FL.png",
+   "kind": "image",
+   "size": 159586
+  },
+  {
+   "path": "04_Figures/Sim1_MN.png",
+   "kind": "image",
+   "size": 149050
+  },
+  {
+   "path": "04_Figures/Sim2_AZ.png",
+   "kind": "image",
+   "size": 205450
+  },
+  {
+   "path": "04_Figures/Sim2_FL.png",
+   "kind": "image",
+   "size": 205179
+  },
+  {
+   "path": "04_Figures/Sim2_MN.png",
+   "kind": "image",
+   "size": 155039
+  },
+  {
+   "path": "04_Figures/Sim3_AZ.png",
+   "kind": "image",
+   "size": 66212
+  },
+  {
+   "path": "04_Figures/Sim3_FL.png",
+   "kind": "image",
+   "size": 57129
+  },
+  {
+   "path": "04_Figures/Sim3_MN.png",
+   "kind": "image",
+   "size": 55750
+  },
+  {
+   "path": "05_Poster/Poster_final.pdf",
+   "kind": "file",
+   "size": 2166400
+  },
+  {
+   "path": "06_Report/Project-Report.pdf",
+   "kind": "file",
+   "size": 394577
+  },
+  {
+   "path": "06_Report/Project-Report.pptx",
+   "kind": "file",
+   "size": 2033159
+  },
+  {
+   "path": "06_Report/Undergrad_M.ArchExample_Final-Project.docx",
+   "kind": "file",
+   "size": 1385653
+  },
+  {
+   "path": "06_Report/Undergrad_M.ArchExample_Final-Project.pdf",
+   "kind": "file",
+   "size": 247085,
+   "note": "PDF of Undergrad_M.ArchExample_Final-Project.docx"
+  }
+ ],
+ "omitted": [
+  {
+   "path": "00_Project_Cover/Project Cover (Photoshop File).psd",
+   "why": "source file for desktop software",
+   "size": 5422017
+  },
+  {
+   "path": "05_Poster/Poster_source.indd",
+   "why": "source file for desktop software",
+   "size": 23478272
+  }
+ ]
+}

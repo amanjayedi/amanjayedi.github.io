@@ -1,0 +1,14 @@
+The endeavor is to create accessible, customizable, printer-ready models and associated interfaces designed to be fabricated with bioplastic casting or 3d-printing with the intention of convincing household users and construction professionals alike to creatively offset their sacrificial plastic use.  Parameterized Grasshopper/Rhino and Revit models available.  Additionally, the "Cultivation Tube" in particular was designed with the intention of supporting a cyclical lifecycle in which bioplastic made with supplemental mycelium material would be used to create an environment in which mycelium can be cultivated and which at the end of its "life" would degrade and by nature cultivate more mycelium to create bioplastic, etc.  Additionally, scripts and previews have been developed in Karamba, Octopus, and Simlab so that users can easily tweak the structural stability and aesthetics of their creations.
+
+A) Progress photos of mycelium growth withing fabricated cultivation tube.
+B) Structural analysis of cultivation tube in Karamba/Octopus
+C) Explanation of cultivation tube form and fabrication as well a Grasshopper script
+D) 3D preview and exploded axon animation for cultivation tube in Simlab
+E) Explanation of concrete spacer form and fabrication as well a Grasshopper script
+D) Explanation of household organizer form and fabrication as well a Revit parameters
+E) User guide for using cultivation tube script parameters to adjust form for different mushroom species
+F) 3D preview for concrete form and conduit clip in Simlab
+G) Explanation of conduit clamp form and fabrication as well a Grasshopper script
+H) Explanation of retention clip form and fabrication as well a Revit parameters
+
+
