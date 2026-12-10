@@ -326,7 +326,7 @@ export const projects: Entry[] = [
     ],
     info: [
       { label: "Team", items: ["Meftah Uddin", "MD Obidul Haque", "Aubry Boulware", "Abigail Hillman", "Chloe Harmon", "Jayedi Aman (corresponding)"] },
-      { label: "Origin", items: [{ text: "Grew from student projects in Data-Driven Building Design", href: "/teaching/data-driven-design/" }] },
+      { label: "Origin", items: [{ text: "Grew from student projects in Data-driven Design", href: "/teaching/data-driven-design/" }] },
     ],
     papers: [
       { title: "RecTwin: A Digital Twin Framework Using Virtual Sensing for Occupancy-Aware Energy Modeling", venue: "ASim2026, IBPSA Asia", year: "2026", url: "https://doi.org/10.26868/30805880.2026.356" },

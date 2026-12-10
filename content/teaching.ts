@@ -55,7 +55,7 @@ export const courses: Course[] = [
   {
     slug: "data-driven-design",
     code: "ARCHST 4325 / 7325",
-    title: "Data-Driven Building Design",
+    title: "Data-driven Design",
     terms: "Spring 2026",
     place: "University of Missouri",
     instructors: "Jayedi Aman",
@@ -63,7 +63,7 @@ export const courses: Course[] = [
     cover: "/img/covers/data-driven-design.jpg",
     short: "A research-intensive, AI-integrated course: simulation, Python and machine learning, ending in team research posters.",
     summary: [
-      "Data-Driven Design teaches students to ask and answer building performance questions with data, simulation and AI. The course moves from small to large. Students begin with a short recap of climate and passive design, then simulate energy and daylight for a single building in Rhino and Grasshopper. They scale up to city blocks with urban modeling, then add environmental APIs, Python notebooks and machine learning prediction.",
+      "Data-driven Design teaches students to ask and answer building performance questions with data, simulation and AI. The course moves from small to large. Students begin with a short recap of climate and passive design, then simulate energy and daylight for a single building in Rhino and Grasshopper. They scale up to city blocks with urban modeling, then add environmental APIs, Python notebooks and machine learning prediction.",
       "The second half of the semester is team research. Each team frames a question, builds a reproducible workflow, and presents a poster at Show Me Research Week, with doctoral students also preparing a conference-ready paper. Students train machine learning models to predict energy use, comfort and daylight, and use generative AI as a research aid only in assigned tasks, citing each use. Each prediction exercise ends with a short discussion of uncertainty and ethics.",
     ],
     deliverables: [
