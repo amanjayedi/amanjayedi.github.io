@@ -172,7 +172,7 @@ export const courses: Course[] = [
       { project: "Ar(More)", students: "Boris Murillo", term: "Fall 2025", pages: [94], videos: [{ src: "/video/df-armore.mp4", cap: "Process video, Boris Murillo." }] },
       { project: "Pocket Sensor Pod, cross-course collaboration", students: "Student groups with INFOTC 4980 teams", term: "Fall 2026", pages: [95, 96], link: { text: "Research project", href: "/projects/pocket-sensor-pod/" } },
       { slug: "pod-01", lead: "photos/IMG_9659.jpg", folder: "digital-fabrication/fall-2026/pod-01", cover: "/work/digital-fabrication/fall-2026/pod-01/cover.jpg", term: "Fall 2026",
-        project: "Sensor pod 01",
+        project: "Sensor pod 01: SPD",
         students: "Blust, Hanenkratt",
         desc: "A layered box enclosure printed in rainbow filament, developed from hand sketches and tapered studies in Rhino, with the build documented in photos, process videos and a final video." },
       { slug: "pod-02", lead: "pod_pictures/Pod-Picture.png", folder: "digital-fabrication/fall-2026/pod-02", cover: "/work/digital-fabrication/fall-2026/pod-02/cover.jpg", term: "Fall 2026",
