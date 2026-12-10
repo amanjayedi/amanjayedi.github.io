@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Nav from "@/components/Nav";
+import "@fontsource-variable/inter-tight";
+import "@fontsource-variable/inter";
 import "./globals.css";
 
 export const metadata: Metadata = {

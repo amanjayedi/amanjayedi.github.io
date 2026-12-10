@@ -5,8 +5,8 @@
   --rule: #e3e3e0;
   --accent: #fd5e53;
   --accent-ink: #c8382e; /* darker for small text on white */
-  --display: "neue-haas-grotesk-display", "Inter Tight", "Helvetica Neue", Arial, sans-serif;
-  --text: "neue-haas-grotesk-text", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --display: "neue-haas-grotesk-display", "Inter Tight Variable", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --text: "neue-haas-grotesk-text", "Inter Variable", "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; min-width: 0; }
