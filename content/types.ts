@@ -3,7 +3,8 @@ export type Block =
   | { h: string }
   | { img: string; cap?: string }
   | { pair: [string, string]; caps?: [string, string] }
-  | { video: string; youtube?: string };
+  | { video: string; youtube?: string; src?: string; sound?: boolean }
+  | { vpair: [string, string]; caps: [string, string] };
 
 export type Paper = { title: string; venue: string; year: string; url?: string; note?: string };
 

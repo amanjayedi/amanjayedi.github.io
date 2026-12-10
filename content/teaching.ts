@@ -1,4 +1,4 @@
-export type Work = { project: string; students: string; term: string; pages: number[]; link?: { text: string; href: string } };
+export type Work = { project: string; students: string; term: string; pages: number[]; link?: { text: string; href: string }; videos?: { src: string; cap: string }[] };
 
 export type Course = {
   slug: string;
@@ -113,8 +113,8 @@ export const courses: Course[] = [
       { project: "Phone holders", students: "Andrew Bush, Joshua Daly", term: "Fall 2025", pages: [90] },
       { project: "Coaster competition and phone holder", students: "Nora Shih, Ezra Stimac, Ben Hendricks, Lancing Moore", term: "Fall 2025", pages: [91] },
       { project: "Client projects: lamps, trellis, pen holder, keychain and more", students: "Austin Tinsley, Brandon Sfikas, Garrett Taylor, Dani Jennings, Joshua Daly, Emery Evans", term: "Fall 2025", pages: [92] },
-      { project: "Informal Settlements (medal holder)", students: "Ben Hendricks, Milena Fischer", term: "Fall 2025", pages: [93] },
-      { project: "Ar(More)", students: "Boris Murillo", term: "Fall 2025", pages: [94] },
+      { project: "Informal Settlements (medal holder)", students: "Ben Hendricks, Milena Fischer", term: "Fall 2025", pages: [93], videos: [{ src: "/video/df-medal.mp4", cap: "Process video, Ben Hendricks and Milena Fischer." }] },
+      { project: "Ar(More)", students: "Boris Murillo", term: "Fall 2025", pages: [94], videos: [{ src: "/video/df-armore.mp4", cap: "Process video, Boris Murillo." }] },
       { project: "Pocket Sensor Pod, cross-course collaboration", students: "Student groups with INFOTC 4980 teams", term: "Fall 2026", pages: [95, 96], link: { text: "Research project", href: "/projects/pocket-sensor-pod/" } },
     ],
     pods: true,

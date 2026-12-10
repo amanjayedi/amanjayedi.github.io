@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { courses, pods } from "@/content/teaching";
+import { Vid } from "@/components/EntryPage";
 
 export function generateStaticParams() {
   return courses.map((c) => ({ slug: c.slug }));
@@ -78,6 +79,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                   <a href={`/img/${c.slug}/page-${p}.jpg`} target="_blank" rel="noopener"><img src={`/img/${c.slug}/page-${p}.jpg`} alt={`${w.project}, ${w.students}`} loading="lazy" /></a>
                 </figure>
               ))}
+              {w.videos?.map((v) => <Vid key={v.src} src={v.src} cap={v.cap} sound />)}
             </section>
           ))}
         </article>

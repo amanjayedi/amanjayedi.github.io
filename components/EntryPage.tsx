@@ -10,6 +10,20 @@ function Fig({ src, cap }: { src: string; cap?: string }) {
   );
 }
 
+export function Vid({ src, cap, sound }: { src: string; cap?: string; sound?: boolean }) {
+  const poster = src.replace(/\.mp4$/, ".jpg");
+  return (
+    <figure>
+      {sound ? (
+        <video className="mv" src={src} poster={poster} controls preload="metadata" playsInline />
+      ) : (
+        <video className="mv" src={src} poster={poster} autoPlay muted loop playsInline controls preload="metadata" />
+      )}
+      {cap && <figcaption>{cap}</figcaption>}
+    </figure>
+  );
+}
+
 function B({ b }: { b: Block }) {
   if ("p" in b) return <p>{b.p}</p>;
   if ("h" in b) return <h2>{b.h}</h2>;
@@ -21,7 +35,15 @@ function B({ b }: { b: Block }) {
         <Fig src={b.pair[1]} cap={b.caps?.[1]} />
       </div>
     );
-  if ("video" in b)
+  if ("vpair" in b)
+    return (
+      <div className="pair">
+        <Vid src={b.vpair[0]} cap={b.caps[0]} />
+        <Vid src={b.vpair[1]} cap={b.caps[1]} />
+      </div>
+    );
+  if ("video" in b) {
+    if (b.src) return <Vid src={b.src} cap={b.video} sound={b.sound} />;
     return (
       <figure>
         {b.youtube ? (
@@ -32,6 +54,7 @@ function B({ b }: { b: Block }) {
         <figcaption>{b.video}</figcaption>
       </figure>
     );
+  }
   return null;
 }
 
