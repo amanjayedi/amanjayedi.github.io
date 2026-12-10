@@ -6,7 +6,7 @@ import "@fontsource-variable/inter";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://amanjayedi.github.io"),
+  metadataBase: new URL("https://amanjayedi.com"),
   title: { default: "Jayedi Aman, Architect and Educator", template: "%s · Jayedi Aman" },
   description: "Jayedi Aman, PhD. Architect and educator working in architecture and urban informatics. Assistant Professor and Director of the Spatial Intelligence Lab, University of Missouri.",
   openGraph: { title: "Jayedi Aman, Architect and Educator", images: ["/img/covers/pod.jpg"], type: "website" },

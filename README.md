@@ -1,6 +1,6 @@
 # Jayedi Aman · Architect and Educator
 
-**Live site: [amanjayedi.github.io](https://amanjayedi.github.io/)**
+**Live site: [amanjayedi.com](https://amanjayedi.com/)** (also at amanjayedi.github.io)
 
 This is the portfolio website of Jayedi Aman, PhD. He is an Assistant Professor and the Director of the Spatial Intelligence Lab (SiL) in the Department of Architectural Studies at the University of Missouri. His work is in architecture and urban informatics. He builds AI-driven digital twins that join what a place measures with how people live in it.
 
@@ -8,10 +8,10 @@ This is the portfolio website of Jayedi Aman, PhD. He is an Assistant Professor 
 
 | Tab | Contents |
 |---|---|
-| [Projects](https://amanjayedi.github.io/) | 15 research projects, filterable by theme (Build It Green, Sensing and digital twins, Settlement resilience). Each page has the project text, figures, team and linked publications. |
-| [Practice](https://amanjayedi.github.io/practice/) | Six works from PoriLekh, Dhaka (2014–2020): built projects, public landscapes and national competitions. |
-| [Teaching](https://amanjayedi.github.io/teaching/) | Teaching philosophy, then seven courses. Each course has a summary, deliverables, prerequisites and a student work table linked to the students' boards. |
-| [About](https://amanjayedi.github.io/about/) | Bio, positions and education, honors, contact, profile links, and the [CV](https://amanjayedi.github.io/files/CV_JayediAman.pdf) and [resume](https://amanjayedi.github.io/files/Resume_JayediAman.pdf). |
+| [Projects](https://amanjayedi.com/) | 15 research projects, filterable by theme (Build It Green, Sensing and digital twins, Settlement resilience). Each page has the project text, figures, team and linked publications. |
+| [Practice](https://amanjayedi.com/practice/) | Six works from PoriLekh, Dhaka (2014–2020): built projects, public landscapes and national competitions. |
+| [Teaching](https://amanjayedi.com/teaching/) | Teaching philosophy, then seven courses. Each course has a summary, deliverables, prerequisites and a student work table linked to the students' boards. |
+| [About](https://amanjayedi.com/about/) | Bio, positions and education, honors, contact, profile links, and the [CV](https://amanjayedi.com/files/CV_JayediAman.pdf) and [resume](https://amanjayedi.com/files/Resume_JayediAman.pdf). |
 
 ## Elsewhere
 
