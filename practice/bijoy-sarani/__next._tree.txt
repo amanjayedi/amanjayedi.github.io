@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/1n5ft9-hq9xjv.css","style"]
+:HL["https://use.typekit.net/oip7glk.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"bijoy-sarani","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"practice","h":96,"c":"$Q2"}]]
+0:{"b":"K-NU6Qa68cty2haMzZDvB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

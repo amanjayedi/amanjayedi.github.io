@@ -20,7 +20,7 @@ This is the portfolio website of Jayedi Aman, PhD. He is an Assistant Professor 
 ## How the site is built
 
 - **Framework:** [Next.js](https://nextjs.org/) with static export (`output: "export"`), TypeScript and plain CSS.
-- **Hosting:** GitHub Pages. The site is built and deployed by [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) on every push to `main`. In Settings, under Pages, Source must be set to **GitHub Actions**.
+- **Hosting:** GitHub Pages. The built site is also committed at the repository root (`index.html`, `_next/`, `projects/` and so on), so Pages serves it whether its source is a branch or GitHub Actions. After editing content, run `./scripts/sync-root.sh` and commit. Images, videos and PDFs live in `img/`, `video/` and `files/` at the root; `public/` links to them.
 - **Type:** Neue Haas Grotesk Display and Text, through Adobe Fonts (kit `oip7glk`). The accent color is `#FD5E53`.
 
 ## Editing content
@@ -34,7 +34,7 @@ All text lives in `content/`. You don't need to touch the page code to change it
 | `content/teaching.ts` | Teaching philosophy, courses, student work and the sensor pod table |
 | `app/about/page.tsx` | Bio, timeline, honors and links |
 
-Images go in `public/img/<slug>/`, project covers in `public/img/covers/`, and PDFs in `public/files/`.
+Images go in `img/<slug>/`, project covers in `img/covers/`, videos in `video/` and PDFs in `files/`.
 
 A project body is a list of blocks:
 
@@ -52,6 +52,7 @@ A project body is a list of blocks:
 npm install
 npm run dev      # http://localhost:3000
 npm run build    # static site in out/
+./scripts/sync-root.sh   # build and copy the site to the repository root before committing
 ```
 
 © Jayedi Aman. The text and images are not open-licensed. Student work appears with the students' permission.
