@@ -49,6 +49,12 @@ export default function About() {
           <a href="/files/Resume_JayediAman.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
         </div>
 
+        <h2>Course sites</h2>
+        <div className="docs">
+          <a href="https://archst4950.github.io/" target="_blank" rel="noopener">Parametric Design and Digital Fabrication, ARCHST 4950 / 7950</a>
+          <a href="https://archst4325.github.io/" target="_blank" rel="noopener">Data-driven Design, ARCHST 4325RI / 7325</a>
+        </div>
+
         <h2>Positions and education</h2>
         <table className="tl"><tbody>{timeline.map(([y, t]) => <tr key={t}><td>{y}</td><td>{t}</td></tr>)}</tbody></table>
 
