@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { courses } from "@/content/teaching";
+import { courses, shortName } from "@/content/teaching";
 import { readWork, fileUrl, size, ext } from "@/lib/work";
 
 export function generateStaticParams() {
@@ -46,17 +46,19 @@ export default async function Page({ params }: { params: Promise<{ slug: string;
   const videos = d.files.filter((x) => x.kind === "video").sort((a, b) => (/final/i.test(b.path) ? 1 : 0) - (/final/i.test(a.path) ? 1 : 0));
   const docs = d.files.filter((x) => x.kind === "file" && /\.pdf$/i.test(x.path));
   const li = Math.max(0, images.findIndex((x) => x.path === w.lead));
+  const keyDocs = docs.filter((x) => /poster|report|paper|docs|submission|board/i.test(x.path));
   const lead = images.slice(li, li + 1);
   const rest = images.filter((_, k) => k !== li);
   return (
     <>
-      <div className="crumb"><Link href="/teaching/">Teaching</Link> / <Link href={`/teaching/${c.slug}/`}>{c.title}</Link> / <b>{w.project.split(":")[0]}</b></div>
+      <div className="crumb"><Link href="/teaching/">Teaching</Link> / <Link href={`/teaching/${c.slug}/`}>{c.title}</Link> / <b>{shortName(w)}</b></div>
       <div className="entry course">
         <article>
           <h1>{w.project}</h1>
-          <p className="meta">{c.code}, {c.title}, {w.term}</p>
+          <p className="meta">{c.code}, {c.title}, {w.term}{w.group ? `, ${w.group}` : ""}</p>
           <p className="authors">{w.students}</p>
           {w.desc && <p>{w.desc}</p>}
+          {!w.desc && w.group && c.groupNotes?.[w.group] && <p>{c.groupNotes[w.group]}</p>}
           {w.award && <p className="award">{w.award}</p>}
 
           {lead.map((x) => (
@@ -81,7 +83,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string;
           </div>
 
           <h2 id="files">Files</h2>
-          <p className="note">Everything the team submitted, in their folders. Images were resized and videos compressed for the web; documents are converted to PDF next to the originals. {d.files.length} files, {size(d.total)}.</p>
+          <p className="note">Everything that was submitted, in its folders. Images were resized and videos compressed for the web; documents are converted to PDF next to the originals. {d.count} files, {size(d.total)}.</p>
           {d.folders.map((g) => (
             <details className="term folder" key={g.name} open={d.folders.length <= 3 || /poster|report|docs|cover/i.test(g.name)}>
               <summary>{label(g.name)}<span>{g.files.length} {g.files.length === 1 ? "file" : "files"}</span></summary>
@@ -105,16 +107,16 @@ export default async function Page({ params }: { params: Promise<{ slug: string;
         <aside className="info" aria-label="Project information">
           <h4>Course</h4><ul><li><Link href={`/teaching/${c.slug}/`}>{c.code}</Link></li><li>{c.title}</li></ul>
           <h4>Term</h4><ul><li>{w.term}</li></ul>
-          <h4>Students</h4><ul>{w.students.split(", ").map((n) => <li key={n}>{n}</li>)}</ul>
+          <h4>{w.students.includes(",") ? "Students" : "Student"}</h4><ul>{w.students.split(", ").map((n) => <li key={n}>{n}</li>)}</ul>
           <h4>Instructors</h4><ul>{c.instructors.split(", ").map((n) => <li key={n}>{n}</li>)}</ul>
-          {docs.length > 0 && (<><h4>Documents</h4><ul>{docs.filter((x) => /poster|report|paper|docs|submission/i.test(x.path)).slice(0, 8).map((x) => <li key={x.path}><a href={fileUrl(d.base, x.path)} target="_blank" rel="noopener">{label(x.path.replace(/\.pdf$/i, "").split("/").pop()!)}</a></li>)}</ul></>)}
+          {keyDocs.length > 0 && (<><h4>Documents</h4><ul>{keyDocs.slice(0, 8).map((x) => <li key={x.path}><a href={fileUrl(d.base, x.path)} target="_blank" rel="noopener">{label(x.path.replace(/\.pdf$/i, "").split("/").pop()!)}</a></li>)}</ul></>)}
           {w.link && (<><h4>Related</h4><ul><li><Link href={w.link.href}>{w.link.text}</Link></li></ul></>)}
         </aside>
       </div>
       <div className="rule" />
       <div className="pager">
-        {prev ? <Link href={`/teaching/${c.slug}/${prev.slug}/`}>Previous<b>{prev.project.split(":")[0]}</b></Link> : <span />}
-        {next ? <Link href={`/teaching/${c.slug}/${next.slug}/`} style={{ textAlign: "right" }}>Next<b>{next.project.split(":")[0]}</b></Link> : <span />}
+        {prev ? <Link href={`/teaching/${c.slug}/${prev.slug}/`}>Previous<b>{shortName(prev)}</b></Link> : <span />}
+        {next ? <Link href={`/teaching/${c.slug}/${next.slug}/`} style={{ textAlign: "right" }}>Next<b>{shortName(next)}</b></Link> : <span />}
       </div>
     </>
   );

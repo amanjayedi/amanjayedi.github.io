@@ -4,7 +4,6 @@ import { courses, philosophy } from "@/content/teaching";
 export const metadata = { title: "Teaching" };
 
 export default function Teaching() {
-  const groups = ["University of Missouri", "Bangladesh University of Engineering and Technology", "Ahsanullah University of Science and Technology"] as const;
   const label = { "University of Missouri": "University of Missouri, Department of Architectural Studies", "Bangladesh University of Engineering and Technology": "Bangladesh University of Engineering and Technology, Dhaka (co-taught)", "Ahsanullah University of Science and Technology": "Ahsanullah University of Science and Technology, Dhaka" };
   return (
     <>
@@ -20,16 +19,25 @@ export default function Teaching() {
           ))}
         </dl>
       </div>
-      {groups.map((g) => (
-        <section key={g}>
-          <p className="sec">{label[g]}</p>
-          <div className="grid">
+      <section>
+        <p className="sec">{label["University of Missouri"]}</p>
+        <div className="grid">
+          {courses.filter((c) => c.institution === "University of Missouri").map((c) => (
+            <Card key={c.slug} href={`/teaching/${c.slug}/`} cover={c.cover} title={c.title} year={c.terms} short={c.short} />
+          ))}
+        </div>
+      </section>
+      {/* The two Dhaka universities have one course each, so they share a row. */}
+      <section className="grid">
+        {(["Bangladesh University of Engineering and Technology", "Ahsanullah University of Science and Technology"] as const).map((g) => (
+          <div key={g}>
+            <p className="sec" style={{ margin: "0 0 30px" }}>{label[g]}</p>
             {courses.filter((c) => c.institution === g).map((c) => (
               <Card key={c.slug} href={`/teaching/${c.slug}/`} cover={c.cover} title={c.title} year={c.terms} short={c.short} />
             ))}
           </div>
-        </section>
-      ))}
+        ))}
+      </section>
     </>
   );
 }

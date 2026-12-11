@@ -177,3 +177,6 @@ details.folder summary { font-size: 14.5px; }
   .tbl .who { display: block; }
   .gal { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.tbl.work tr.grp td { padding: 18px 0 8px; border-bottom: 1px solid var(--ink); }
+.tbl.work tr.grp b { font: 500 14.5px var(--display); }
+.info .cnt { color: var(--mute); font-size: 12.5px; }

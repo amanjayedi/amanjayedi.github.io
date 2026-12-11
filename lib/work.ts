@@ -34,13 +34,15 @@ export function readWork(folder: string) {
   files = files.filter((f) => !(f.kind === "image" && /\.jpg$/i.test(f.path) && vids.has(f.path.replace(/\.jpg$/i, ""))));
   files.sort((a, b) => a.path.localeCompare(b.path, "en", { numeric: true }));
   const groups = new Map<string, WorkFile[]>();
-  for (const f of files) {
+  // Page previews rendered from PDFs are shown in the gallery, not listed as submitted files.
+  for (const f of files.filter((x) => !/-preview(-\d+)?\.jpg$/i.test(x.path))) {
     const k = f.path.includes("/") ? f.path.slice(0, f.path.lastIndexOf("/")) : "";
     groups.set(k, [...(groups.get(k) ?? []), f]);
   }
   const folders: Folder[] = [...groups].map(([name, fs]) => ({ name, files: fs }));
-  const total = files.reduce((s, f) => s + f.size, 0);
-  return { base: `/work/${folder}/`, files, folders, omitted: manifest.omitted, total };
+  const listed = folders.flatMap((g) => g.files);
+  const total = listed.reduce((s, f) => s + f.size, 0);
+  return { base: `/work/${folder}/`, files, folders, omitted: manifest.omitted, total, count: listed.length };
 }
 
 export const fileUrl = (base: string, p: string) => base + p.split("/").map(encodeURIComponent).join("/");
