@@ -58,7 +58,7 @@ export const projects: Entry[] = [
       { pair: [im("pocket-to-twin", 2), im("pocket-to-twin", 3)], caps: ["Campus buildings from drone LiDAR.", "Three test scales: small, medium and large."] },
       { pair: [im("pocket-to-twin", 4), im("pocket-to-twin", 5)], caps: ["Traditional photogrammetry point cloud.", "Gaussian Splatting result."] },
       { video: "Fly-through of the campus drone LiDAR, locating the test structures.", src: "/video/p2t-2.mp4" },
-      { video: "A Gaussian Splatting scene trained in nerfstudio (Splatfacto).", src: "/video/p2t-1.mp4" },
+      { video: "VGGT and Gaussian Splatting training outcome of a small house on the Mizzou campus, with rendered color above and depth below.", src: "/video/p2t-vggt-gs.mp4" },
       { p: "Reconstruction quality fell sharply with scale. Completeness reached 96.6 percent for the monument but dropped to 33.4 and 17.2 percent for the larger buildings, while Chamfer distance rose from 59.5 to 494.5 cm. The limit was what a handheld phone could see, not what the model could learn. Everyday devices can already document small structures and interiors, and pairing them with phone depth data or drone views points toward digital twins that communities can build and update themselves." },
       { img: im("pocket-to-twin", 6), cap: "Completeness and Chamfer distance by scale." },
       { img: "/img/pocket-to-twin/x-s13_10.jpg", cap: "Phone images, phone LiDAR and drone LiDAR for the three test structures." },
