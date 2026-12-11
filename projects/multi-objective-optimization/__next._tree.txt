@@ -4,4 +4,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"multi-objective-optimization","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"projects","h":96,"c":"$Q2"}]]
-0:{"b":"BKa0KiD0Uvb4hdcJBDkOY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"2VIQiPP0mHXDlWA5Q_dGB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

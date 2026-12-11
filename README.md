@@ -1,4 +1,4 @@
-# Jayedi Aman · Architect and Educator
+# Jayedi Aman · Architect and Researcher, Architecture and Urban Informatics
 
 **Live site: [amanjayedi.com](https://amanjayedi.com/)** (also at amanjayedi.github.io)
 

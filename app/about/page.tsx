@@ -38,7 +38,7 @@ export default function About() {
       <div><img className="portrait" src="/img/portrait.jpg" alt="Portrait of Jayedi Aman" /></div>
       <div>
         <h1>Jayedi Aman, PhD</h1>
-        <p className="role">Architect and Educator. Assistant Professor and Director, Spatial Intelligence Lab (SiL), Department of Architectural Studies, University of Missouri.</p>
+        <p className="role">Architect and Researcher, Architecture and Urban Informatics. Assistant Professor and Director, Spatial Intelligence Lab (SiL), Department of Architectural Studies, University of Missouri.</p>
         <p>I work across architecture, geography and computation. My work sits within urban informatics, and I try to keep it domain-agnostic, so the same methods can address energy, comfort, climate or perception. I develop AI-driven digital twins that help people plan, design and operate buildings and cities.</p>
         <p>Each twin brings three parts together. Emerging data, such as street view images, 3D scans, public posts and utility records, record the city. The physical lens asks how a place performs. The human-centric lens asks how people perceive it and behave in it. AI helps join them at a speed and scale that design can use. To me, a twin is also a kind of drawing: it selects, measures and projects, so someone has to decide what it shows and to whom.</p>
         <p>Through the Spatial Intelligence Lab, which I founded and direct, I mentor graduate and undergraduate researchers and share this work with communities and city partners.</p>

@@ -7,9 +7,9 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://amanjayedi.com"),
-  title: { default: "Jayedi Aman, Architect and Educator", template: "%s · Jayedi Aman" },
+  title: { default: "Jayedi Aman, Architect and Researcher", template: "%s · Jayedi Aman" },
   description: "Jayedi Aman, PhD. Architect and educator working in architecture and urban informatics. Assistant Professor and Director of the Spatial Intelligence Lab, University of Missouri.",
-  openGraph: { title: "Jayedi Aman, Architect and Educator", images: ["/img/covers/pod.jpg"], type: "website" },
+  openGraph: { title: "Jayedi Aman, Architect and Researcher", images: ["/img/covers/pod.jpg"], type: "website" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -24,7 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <header className="site">
             <span className="cross l" aria-hidden>+</span>
             <span className="cross r" aria-hidden>+</span>
-            <Link className="name" href="/">Jayedi Aman<small>Architect and Educator</small></Link>
+            <Link className="name" href="/">Jayedi Aman<small>Architect and Researcher, Architecture and Urban Informatics</small></Link>
             <Nav />
           </header>
           <div className="rule" />
