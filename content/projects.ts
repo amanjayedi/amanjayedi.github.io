@@ -232,7 +232,7 @@ export const projects: Entry[] = [
       { pair: [im("pocket-sensor-pod", 7), im("pocket-sensor-pod", 8)], caps: ["Backpack-mounted tripod raises the pod above head height.", "Excerpt of the GPS logging code."] },
       { h: "Testing and validation" },
       { p: "In fall 2026 the Wild Stats capstone team (Gary Singh, Ben Cummings, Osteen Katambwa, Joe Button and Logan White) built the software and tested the pod on campus and in downtown Columbia against reference instruments: Onset HOBO MX1104 loggers for temperature, humidity and light, an Aranet4 for carbon dioxide and a GLO 2 receiver for GPS. Temperature from both onboard sensors stayed mostly within half a degree of the reference, and humidity within about one percent. Half of the GPS fixes fell within 2.3 m of the mean position and 95 percent within 7.7 m. The pod blurs faces as it captures images with open-source software, and remote access let the team troubleshoot it during the field deployment." },
-      { img: "/img/pocket-sensor-pod/r-diagram.jpg", cap: "System diagram: Raspberry Pi 5 with cameras, sensors, GPS, storage and battery." },
+      { img: "/img/pocket-sensor-pod/r-system.jpg", cap: "System diagram: Raspberry Pi 5 with cameras, sensors, GPS, storage and battery." },
       { img: "/img/pocket-sensor-pod/r-env.jpg", cap: "Validation against reference loggers: temperature, humidity and dew point differences, and a carbon dioxide trace." },
       { pair: ["/img/pocket-sensor-pod/r-light.jpg", "/img/pocket-sensor-pod/r-gps.jpg"], caps: ["Ambient light on a walk from indoor lighting to full sun.", "GPS scatter around the mean position."] },
     ],
