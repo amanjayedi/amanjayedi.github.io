@@ -4,4 +4,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"studio-i","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"teaching","h":96,"c":"$Q2"}]]
-0:{"b":"ZGCvAITIi5_hKT4Lncmzi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ervsMAI2hWxwz2lZBxCIe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
