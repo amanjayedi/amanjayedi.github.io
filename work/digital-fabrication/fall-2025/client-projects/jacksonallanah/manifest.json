@@ -1,0 +1,31 @@
+{
+ "files": [
+  {
+   "path": "LAMP.mp4",
+   "kind": "video",
+   "size": 3345910
+  },
+  {
+   "path": "PARAMETRICLAMP-1.gh",
+   "kind": "file",
+   "size": 20985
+  },
+  {
+   "path": "PARAMETRICLAMP.jpg",
+   "kind": "image",
+   "size": 118354
+  },
+  {
+   "path": "PARAMETRICLAMPPOSTER.pdf",
+   "kind": "file",
+   "size": 314514
+  }
+ ],
+ "omitted": [
+  {
+   "path": "PARAMETRICLAMP-1.gh.3dm",
+   "why": "Rhino file left off this site for space; on the course site",
+   "size": 51131954
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/1zs0-vfc_to5o.css","style"]
+:HC["/",""]
+:HL["https://use.typekit.net/oip7glk.css","style"]
+:HL["/work/digital-fabrication/fall-2025/client-projects/taylorgarrett/Final_Poster_Fab_Garrett_T_12_6-preview.jpg","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"work","t":"d","k":"client-garrett-taylor","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"digital-fabrication","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"teaching","h":96,"c":"$Q2"}]]
+0:{"b":"ervsMAI2hWxwz2lZBxCIe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
