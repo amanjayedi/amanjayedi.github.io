@@ -20,7 +20,7 @@ export const projects: Entry[] = [
     authors: "Jayedi Aman",
     blocks: [
       { p: "Digital twins can model how a city is built, but not how it feels. Planners still learn about public experience through surveys and interviews that are slow, small and quickly out of date. Meanwhile, people describe their surroundings every day in geotagged posts, and street view imagery records those same streets in detail. This work asks how the physical character of a city shapes public sentiment, and whether language and vision models can measure that link at scale." },
-      { img: im("sensing-city", 1), cap: "Two-phase framework: sentiment inference and urban context inference." },
+      { img: "/img/sensing-city/framework.jpg", cap: "Framework: sentiment inference, urban context inference and relationship assessment." },
       { p: "We gathered 47,107 geotagged Instagram posts from 111 sites in downtown Columbia, Missouri, between 2015 and 2021, and scored each with a BERT-based language model. Along the streets, 341 points spaced 30 m apart each received four street view images. PSPNet segmented sky, trees, sidewalks, roads and buildings, and Mask R-CNN detected people, bicycles and signs, measuring visual enclosure, human scale and streetscape complexity. Spatial regression then related these features to sentiment." },
       { pair: [im("sensing-city", 2), im("sensing-city", 3)], caps: ["Street view image, segmentation and detection.", "30-meter sampling points."] },
       { img: "/img/sensing-city/x-s20_20.jpg", cap: "Street view images and their segmentation along a street." },
@@ -38,6 +38,7 @@ export const projects: Entry[] = [
     ],
     papers: [
       { title: "Urban sentiment mapping using language and vision models in spatial analysis", venue: "Frontiers in Computer Science", year: "2025", url: "https://doi.org/10.3389/fcomp.2025.1504523" },
+      { title: "Sensing the City: Leveraging Geotagged Social Media Posts and Street View Imagery to Model Urban Streetscapes Using Deep Neural Networks", venue: "CAADRIA 2022, POST-CARBON, Sydney, pp. 595–604", year: "2022", url: "https://doi.org/10.52842/conf.caadria.2022.1.595", note: "Aman, J., and Luo, D." },
     ],
   },
   {
@@ -132,6 +133,9 @@ export const projects: Entry[] = [
     papers: [
       { title: "Can Green Building Science Support Systems Thinking for Energy Education?", venue: "Sustainability", year: "2025", url: "https://doi.org/10.3390/su17157008" },
       { title: "“We Spent a Lot of Time Not in My Classroom:” Rural School Buildings as Contexts for Teaching Energy Efficiency", venue: "The Science Teacher", year: "2026", url: "https://doi.org/10.1080/00368555.2026.2703766" },
+      { title: "Green Building Design Studio Game Development with Parametric Simulation and ML Prediction for Green Building Education in Rural Middle Schools", venue: "CAADRIA 2025, ARCHITECTURAL INFORMATICS, Tokyo, vol. 1, pp. 479–488", year: "2025", url: "https://doi.org/10.52842/conf.caadria.2025.1.479", note: "Kim, J. B., Aman, J., Zangori, L., Cole, L., Young, H., and Stimac, C. Runner-up, Best Paper" },
+      { title: "Green Building Design Studio: Simulating Energy Efficient Building Design", venue: "55th Annual Conference of the North American Association for Environmental Education (NAAEE)", year: "2026", note: "Cole, L. B., Aman, J., Young, H., Mohan, A., Kim, J. B., and Zangori, L." },
+      { title: "Teaching Green Building Science, Grades 6–12: Your School as an Energy Lab", venue: "Routledge, Taylor & Francis Group", year: "", note: "Zangori, L., Mohan, A., Cole, L., Kim, J. B., and Aman, J. Book under contract, manuscript due December 2027" },
       { title: "Build It Green: Developing Energy Ideas Through Building Design", venue: "Curriculum book", year: "" },
     ],
   },
@@ -160,6 +164,8 @@ export const projects: Entry[] = [
     ],
     papers: [
       { title: "Experiential learning with energy simulations in the design classroom", venue: "IDEC Annual Conference", year: "2026", note: "Best of Conference, Scholarship of Teaching and Learning" },
+      { title: "Evaluating a Simulation Game for Energy-Efficient Design: Computational Thinking and Usability Outcomes in a University Course", venue: "CAADRIA 2026, HUMANISTIC COMPUTATION AND INTELLIGENCE, Hsinchu, vol. 3, pp. 235–244", year: "2026", url: "https://doi.org/10.52842/conf.caadria.2026.3.235", note: "Aman, J., O’Brien, D., Lam, K., Cole, L. B., Kim, J. B., Zangori, L., Banti, A. L., and Sepehri, P." },
+      { title: "Teaching Design with Energy Simulations: Workshop with a Web-Based Tool", venue: "IDEC 2025 Virtual Symposium", year: "2025", note: "Cole, L., O’Brien, D., Lam, K., Aman, J., Kim, J. B., Sepehri, P., and Zangori, L." },
     ],
   },
   {
