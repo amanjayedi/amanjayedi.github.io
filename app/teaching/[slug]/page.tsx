@@ -63,7 +63,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                   {groupsOf(t).map((g) => [
                     g ? (
                       <tr className="grp" key={`g-${g}`} id={gid(t, g)}>
-                        <td colSpan={4}><b>{g}</b>{c.groupNotes?.[g] && <span className="desc">{c.groupNotes[g]}</span>}</td>
+                        <td colSpan={4}><b>{g}</b>{c.groupFiles?.[g]?.map((f) => <span key={f.href}> · <a className="lnk" href={f.href} target="_blank" rel="noopener">{f.text}</a></span>)}{c.groupNotes?.[g] && <span className="desc">{c.groupNotes[g]}</span>}</td>
                       </tr>
                     ) : null,
                     ...c.work.map((w, k) => w.term !== t || (w.group ?? "") !== g ? null : (

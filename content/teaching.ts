@@ -43,6 +43,8 @@ export type Course = {
   work: Work[];
   /** A sentence under each sub-section heading */
   groupNotes?: Record<string, string>;
+  /** A handout or brief linked beside each sub-section heading */
+  groupFiles?: Record<string, { text: string; href: string }[]>;
 };
 
 export const philosophy = {
@@ -122,6 +124,7 @@ export const courses: Course[] = [
       { slug: "interactive-moo", short: "Interactive MOO", folder: "data-driven-design/spring-2026/interactive-moo", cover: "/work/data-driven-design/spring-2026/interactive-moo/cover.jpg", term: "Spring 2026",
         project: "Interactive multi-objective optimization with deep learning",
         students: "Meftah Uddin",
+        link: { text: "Became a research paper", href: "/projects/multi-objective-optimization/" },
         desc: "A neural network surrogate trained on 600 EnergyPlus runs replaces simulation inside NSGA-III, so a web dashboard can return Pareto-optimal designs for energy use, peak heating and daylight in one to three minutes. Written with Sanjeev Khanna." },
     ],
   },
@@ -178,6 +181,10 @@ export const courses: Course[] = [
       "Pocket Sensor Pod": "The client project of Fall 2026, built with INFOTC 4980 Senior Capstone teams: each pair designed, printed and assembled a carried enclosure for a Raspberry Pi sensor kit.",
       "Business card holder competition": "The first-half competition of Fall 2026: each student designed a parametric business card and a holder for it in Grasshopper, then laser cut or 3D printed both.",
       "Phone holder competition": "The first-half competition of Fall 2025: a parametric phone holder designed in Grasshopper and fabricated by laser cutting or 3D printing, presented on a single board.",
+    },
+    groupFiles: {
+      "Pocket Sensor Pod": [{ text: "Pod intro handout (PDF)", href: "/files/teaching/ARCHST4950_Fall2026_Pocket-Sensor-Pod_Intro.pdf" }],
+      "Business card holder competition": [{ text: "Competition brief (PDF)", href: "/files/teaching/ARCHST4950_Fall2026_Business-Card-Holder_Brief.pdf" }],
     },
     work: [
       { project: "Phone holders, portfolio board", group: "Phone holder competition", students: "Andrew Bush, Joshua Daly", term: "Fall 2025", pages: [90] },
