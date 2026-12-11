@@ -41,7 +41,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <article>
           <h1>{c.title}</h1>
           <p className="meta">{c.code !== c.title ? `${c.code}, ` : ""}{c.terms}</p>
-          <p className="authors">{c.instructors}</p>
+          <p className="authors">{c.advisor ? `Student advisor: ${c.advisor}. Instructors: ${c.instructors}` : c.instructors}</p>
 
           <h2>Summary</h2>
           {c.summary.map((p) => <p key={p.slice(0, 20)}>{p}</p>)}
@@ -103,6 +103,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <h4>Course</h4><ul><li>{c.code}</li></ul>
           <h4>Terms</h4><ul><li>{c.terms}</li></ul>
           <h4>Where</h4><ul><li>{c.place}</li></ul>
+          {c.advisor && <><h4>Student advisor</h4><ul><li>{c.advisor}</li></ul></>}
           <h4>Instructors</h4><ul>{c.instructors.split(", ").map((n) => <li key={n}>{n}</li>)}</ul>
           {hasGroups
             ? terms.map((t) => (<div key={t}><h4>{t}</h4><ul>{groupsOf(t).map((g) => <li key={g}><a href={`#${gid(t, g)}`}>{g || "Student work"}</a> <span className="cnt">{c.work.filter((w) => w.term === t && (w.group ?? "") === g).length}</span></li>)}</ul></div>))

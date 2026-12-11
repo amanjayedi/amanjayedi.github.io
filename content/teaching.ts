@@ -32,6 +32,8 @@ export type Course = {
   terms: string;
   place: string;
   instructors: string;
+  /** When I advised students rather than taught the course: shown as "Student advisor" */
+  advisor?: string;
   institution: Institution;
   cover: string;
   short: string;
@@ -368,7 +370,8 @@ export const courses: Course[] = [
     title: "Thesis Architecture Studio",
     terms: "2018",
     place: "Ahsanullah University of Science and Technology, Dhaka",
-    instructors: "Jayedi Aman, Sujaul Khan, M. M. Muktadir, Nujaba Binte Kabir",
+    instructors: "Sujaul Khan, M. M. Muktadir, Nujaba Binte Kabir",
+    advisor: "Jayedi Aman",
     institution: "Ahsanullah University of Science and Technology",
     cover: "/img/covers/thesis-studio.jpg",
     short: "The final B.Arch. studio: land ports on the border, a civic centre and a cultural institute.",
