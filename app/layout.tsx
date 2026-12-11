@@ -24,7 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <header className="site">
             <span className="cross l" aria-hidden>+</span>
             <span className="cross r" aria-hidden>+</span>
-            <Link className="name" href="/">Jayedi Aman<small>Architect and Researcher, Architecture and Urban Informatics</small></Link>
+            <Link className="name" href="/">Jayedi Aman<small>Architect and Researcher<span>Architecture and Urban Informatics</span></small></Link>
             <Nav />
           </header>
           <div className="rule" />
