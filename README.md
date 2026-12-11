@@ -8,9 +8,9 @@ This is the portfolio website of Jayedi Aman, PhD. He is an Assistant Professor 
 
 | Tab | Contents |
 |---|---|
-| [Projects](https://amanjayedi.com/) | 15 research projects, filterable by theme (Build It Green, Sensing and digital twins, Settlement resilience). Each page has the project text, figures, team and linked publications. |
+| [Research](https://amanjayedi.com/) | 15 research projects, filterable by theme (Build It Green, Sensing and digital twins, Settlement resilience). Each page has the project text, figures, team and linked publications. |
+| [Teaching](https://amanjayedi.com/teaching/) | Teaching philosophy, then eight courses at Missouri, BUET and AUST. Student work is grouped by semester, and each project has its own page with figures, videos and every submitted file. |
 | [Practice](https://amanjayedi.com/practice/) | Six works from PoriLekh, Dhaka (2014–2020): built projects, public landscapes and national competitions. |
-| [Teaching](https://amanjayedi.com/teaching/) | Teaching philosophy, then seven courses. Each course has a summary, deliverables, prerequisites and a student work table linked to the students' boards. |
 | [About](https://amanjayedi.com/about/) | Bio, positions and education, honors, contact, profile links, and the [CV](https://amanjayedi.com/files/CV_JayediAman.pdf) and [resume](https://amanjayedi.com/files/Resume_JayediAman.pdf). |
 
 ## Elsewhere

@@ -3,9 +3,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const tabs = [
-  { href: "/", label: "Projects", match: (p: string) => p === "/" || p.startsWith("/projects") },
-  { href: "/practice/", label: "Practice", match: (p: string) => p.startsWith("/practice") },
+  { href: "/", label: "Research", match: (p: string) => p === "/" || p.startsWith("/projects") },
   { href: "/teaching/", label: "Teaching", match: (p: string) => p.startsWith("/teaching") },
+  { href: "/practice/", label: "Practice", match: (p: string) => p.startsWith("/practice") },
   { href: "/about/", label: "About", match: (p: string) => p.startsWith("/about") },
 ];
 

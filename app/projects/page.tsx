@@ -1,7 +1,7 @@
 import ProjectGrid from "@/components/ProjectGrid";
 import { projects, themes } from "@/content/projects";
 
-export const metadata = { title: "Projects" };
+export const metadata = { title: "Research" };
 
 export default function Projects() {
   return (

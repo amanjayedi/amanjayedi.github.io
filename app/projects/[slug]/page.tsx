@@ -17,5 +17,5 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { slug } = await params;
   const i = projects.findIndex((p) => p.slug === slug);
   if (i < 0) notFound();
-  return <EntryPage e={projects[i]} section="Projects" sectionHref="/projects/" prev={projects[i - 1]} next={projects[i + 1]} />;
+  return <EntryPage e={projects[i]} section="Research" sectionHref="/projects/" prev={projects[i - 1]} next={projects[i + 1]} />;
 }
