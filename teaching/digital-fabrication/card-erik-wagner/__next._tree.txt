@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/1h0skbo97gyhp.css","style"]
+:HL["/_next/static/chunks/1zs0-vfc_to5o.css","style"]
 :HC["/",""]
 :HL["https://use.typekit.net/oip7glk.css","style"]
 :HL["/work/digital-fabrication/fall-2026/card-holders/wagnererik/EW-Final-Parametric-Buisness-Card-Holder-Board-preview-1.jpg","image"]
@@ -6,4 +6,4 @@
 3:[["children",{"s":{"n":"work","t":"d","k":"card-erik-wagner","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"digital-fabrication","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"teaching","h":96,"c":"$Q2"}]]
-0:{"b":"s2_-2RS-jgz93z_FDa7Fz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"P3xKiE60bdX2WNWva2ZJa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

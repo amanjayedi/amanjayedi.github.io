@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/1h0skbo97gyhp.css","style"]
+:HL["/_next/static/chunks/1zs0-vfc_to5o.css","style"]
 :HC["/",""]
 :HL["https://use.typekit.net/oip7glk.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"studio-iii","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"teaching","h":96,"c":"$Q2"}]]
-0:{"b":"s2_-2RS-jgz93z_FDa7Fz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"P3xKiE60bdX2WNWva2ZJa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
