@@ -36,7 +36,8 @@ export default function About() {
   return (
     <div className="about">
       <div><img className="portrait" src="/img/portrait.jpg" alt="Portrait of Jayedi Aman" /></div>
-      <div>
+      <div className="txt">
+        <div>
         <h1>Jayedi Aman, PhD</h1>
         <p className="role">Architect and Researcher, Architecture and Urban Informatics. Assistant Professor and Director, Spatial Intelligence Lab (SiL), Department of Architectural Studies, University of Missouri.</p>
         <p>I work across architecture, geography and computation. My work sits within urban informatics, and I try to keep it domain-agnostic, so the same methods can address energy, comfort, climate or perception. I develop AI-driven digital twins that help people plan, design and operate buildings and cities.</p>
@@ -55,6 +56,8 @@ export default function About() {
           <a href="https://archst4325.github.io/" target="_blank" rel="noopener">Data-driven Design, ARCHST 4325RI / 7325</a>
         </div>
 
+        </div>
+        <div>
         <h2>Positions and education</h2>
         <table className="tl"><tbody>{timeline.map(([y, t]) => <tr key={t}><td>{y}</td><td>{t}</td></tr>)}</tbody></table>
 
@@ -66,6 +69,7 @@ export default function About() {
 
         <h2>Elsewhere</h2>
         <div className="links">{links.map(([t, h]) => <a key={t} className="lnk" href={h} target="_blank" rel="noopener">{t}</a>)}</div>
+        </div>
       </div>
     </div>
   );
