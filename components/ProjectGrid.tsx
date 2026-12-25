@@ -17,7 +17,7 @@ export default function ProjectGrid({ items, themes }: { items: Item[]; themes: 
           </button>
         ))}
       </div>
-      <div className="grid">
+      <div className="grid many">
         {shown.map((p) => (
           <Card key={p.slug} href={`/projects/${p.slug}/`} cover={p.cover} title={p.title} year={p.year} short={p.short} />
         ))}

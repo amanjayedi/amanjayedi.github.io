@@ -23,7 +23,7 @@ a { color: inherit; }
 img { max-width: 100%; }
 ::selection { background: var(--accent); color: #fff; }
 
-.wrap { max-width: 1240px; margin: 0 auto; padding: 0 max(4vw, 18px); }
+.wrap { max-width: 2200px; margin: 0 auto; padding: 0 max(4vw, 18px); }
 .rule { height: 1px; background: var(--rule); }
 
 /* header */
@@ -182,3 +182,39 @@ details.folder summary { font-size: 14.5px; }
 .tbl.work tr.grp b { font: 500 14.5px var(--display); }
 .info .cnt { color: var(--mute); font-size: 12.5px; }
 .name small span { display: block; margin-top: 3px; font: 500 10.5px/1.4 var(--display); letter-spacing: .09em; text-transform: uppercase; color: var(--accent); }
+
+/* Desktop: the page fills the window up to 2200px, and type, covers and columns grow with it. */
+@media (min-width: 1240px) {
+  .intro h1, .philo h1 { font-size: clamp(25px, 1.75vw, 38px); }
+  .intro p { font-size: 15px; }
+  .card { --d: clamp(170px, 13vw, 270px); }
+  .card .im { height: var(--d); }
+  .card img { width: var(--d); height: var(--d); }
+  .card p { font-size: 13.5px; }
+  .grid.many { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .grid.many .card { --d: clamp(160px, 12vw, 200px); }
+  .entry { grid-template-columns: minmax(0, 1fr) clamp(340px, 26vw, 600px); gap: clamp(64px, 5vw, 110px); }
+  .entry ul.plain, .about p { max-width: 72ch; }
+  .entry figure:not(.board) img { max-height: 88vh; object-fit: contain; object-position: left; background: none; }
+  .about { grid-template-columns: minmax(0, 480px) minmax(0, 1fr); }
+  .gal { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 1700px) {
+  body { font-size: 17px; }
+  .name { font-size: 24px; }
+  .name small, .info, .tbl, .tl, .entry .meta, .entry .authors, .crumb, .pager { font-size: 15.5px; }
+  nav.tabs a { font-size: 17px; }
+  .chip, .philo dl, .philo dt, .sec, footer.site { font-size: 14.5px; }
+  .intro h1 .kick, .name small span { font-size: 12px; }
+  .intro p { font-size: 16.5px; }
+  .card h3 { font-size: 16px; }
+  .card h3 em, .card p, .info h4, .about h2, figcaption, .tbl .desc, .paper span { font-size: 14.5px; }
+  .grid.many { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .grid.many .card { --d: clamp(200px, 11vw, 250px); }
+  .philo dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 48px; align-content: start; }
+  .philo dt { margin-top: 0; }
+  .about { grid-template-columns: minmax(0, 24vw) minmax(0, 1fr); }
+  .about .txt { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(64px, 5vw, 110px); }
+  .about .txt > div:last-child > h2:first-child { margin-top: 0; }
+  .gal { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
