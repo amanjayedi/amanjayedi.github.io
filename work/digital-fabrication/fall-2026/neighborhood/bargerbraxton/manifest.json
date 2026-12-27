@@ -1,0 +1,26 @@
+{
+ "files": [
+  {
+   "path": "Barger-Parametric-Neighborhood-Boards.pdf",
+   "kind": "file",
+   "size": 4418744
+  },
+  {
+   "path": "building-5.gh",
+   "kind": "file",
+   "size": 53281
+  }
+ ],
+ "omitted": [
+  {
+   "path": "Final Building.3dm",
+   "why": "Rhino model, too large for the website",
+   "size": 31447831
+  },
+  {
+   "path": "Final Building.stl",
+   "why": "3D print file, too large for the website",
+   "size": 116152284
+  }
+ ]
+}

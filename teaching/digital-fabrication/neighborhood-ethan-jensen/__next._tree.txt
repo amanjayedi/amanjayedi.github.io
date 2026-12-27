@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/2h98p_t-px2ru.css","style"]
+:HC["/",""]
+:HL["https://use.typekit.net/oip7glk.css","style"]
+:HL["/work/digital-fabrication/fall-2026/neighborhood/jensenethan/Jensen-Parametric-Neighborhood-Boards-preview-3.jpg","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"work","t":"d","k":"neighborhood-ethan-jensen","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"digital-fabrication","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"teaching","h":96,"c":"$Q2"}]]
+0:{"b":"NwKbg4Z46kz4jfjbGlvi9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

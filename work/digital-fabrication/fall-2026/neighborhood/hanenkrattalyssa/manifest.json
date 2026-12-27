@@ -1,0 +1,16 @@
+{
+ "files": [
+  {
+   "path": "Hanenkratt-Parametric-Neighborhood-Boards.pdf",
+   "kind": "file",
+   "size": 2936596
+  }
+ ],
+ "omitted": [
+  {
+   "path": "Final-Hanenkratt.3dm",
+   "why": "Rhino model, too large for the website",
+   "size": 12836626
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "files": [
+  {
+   "path": "Haque-Parametric-Neighborhood-Boards.pdf",
+   "kind": "file",
+   "size": 3414113
+  },
+  {
+   "path": "ICCM_site.gh",
+   "kind": "file",
+   "size": 15370
+  },
+  {
+   "path": "Sujood_Submission.gh",
+   "kind": "file",
+   "size": 38095
+  },
+  {
+   "path": "iccm.stl",
+   "kind": "file",
+   "size": 668184
+  },
+  {
+   "path": "minar.stl",
+   "kind": "file",
+   "size": 16884
+  }
+ ],
+ "omitted": [
+  {
+   "path": "iccm.gcode.3mf",
+   "why": "printer file",
+   "size": 6390479
+  },
+  {
+   "path": "minar.gcode.3mf",
+   "why": "printer file",
+   "size": 534802
+  },
+  {
+   "path": "iccm LARGER SITE.3dm",
+   "why": "Rhino working file",
+   "size": 62599
+  }
+ ]
+}

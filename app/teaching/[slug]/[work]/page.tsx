@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { courses, shortName } from "@/content/teaching";
+import { Vid } from "@/components/EntryPage";
 import { readWork, fileUrl, size, ext } from "@/lib/work";
 
 export function generateStaticParams() {
@@ -65,7 +66,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string;
             <figure key={x.path}><a href={fileUrl(d.base, x.path)} target="_blank" rel="noopener"><img src={fileUrl(d.base, x.path)} alt={`${w.project.split(":")[0]}, ${label(x.path.replace(/\.[^.]+$/, ""))}`} /></a></figure>
           ))}
 
-          {videos.length > 0 && <h2>Videos</h2>}
+          {(videos.length > 0 || w.videos) && <h2>Videos</h2>}
+          {w.videos?.map((v) => <Vid key={v.src} src={v.src} cap={v.cap} sound />)}
           {videos.map((v) => (
             <figure key={v.path}>
               <video className="mv" src={fileUrl(d.base, v.path)} poster={fileUrl(d.base, v.path.replace(/\.mp4$/i, ".jpg"))} controls preload="none" playsInline />

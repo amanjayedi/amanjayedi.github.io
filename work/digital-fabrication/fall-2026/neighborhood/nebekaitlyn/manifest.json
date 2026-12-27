@@ -1,0 +1,21 @@
+{
+ "files": [
+  {
+   "path": "Nebe-Final-Grasshopper-Script.gh",
+   "kind": "file",
+   "size": 92465
+  },
+  {
+   "path": "Nebe-Parametric-Neighborhood-Boards.pdf",
+   "kind": "file",
+   "size": 4405542
+  }
+ ],
+ "omitted": [
+  {
+   "path": "Nebe Final Project.3dm",
+   "why": "Rhino working file",
+   "size": 1617653
+  }
+ ]
+}
